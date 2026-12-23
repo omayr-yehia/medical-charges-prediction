@@ -1,0 +1,1336 @@
+age,sex,bmi,children,smoker,region,charges,Diagnosis,ICD_10_Code,Procedure,CPT_Code,Medication_Class,Hospital_Type,Doctor_Specialty,Pre_Existing_Count,Severity_Score
+19,female,27.9,0,yes,southwest,16884.924,Depression,F32.9,Colonoscopy,45378,SSRIs,Urgent Care,Psychiatry,1,1.0
+18,male,33.77,1,no,southeast,1725.5523,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Academic Medical Center,Primary Care,1,1.0
+28,male,33.0,3,no,southeast,4449.462,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+33,male,22.705,0,no,northwest,21984.47061,Diabetes,E11.9,Colonoscopy,45378,Insulin,Academic Medical Center,Endocrinology,1,3.0
+32,male,28.88,0,no,northwest,3866.8552,Healthy,Z00.00,Flu Shot,90686,,Specialty Clinic,Primary Care,0,1.0
+31,female,25.74,0,no,southeast,3756.6216,Asthma,J45.909,Office Visit,99213,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+46,female,33.44,1,no,southeast,8240.5896,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,2,1.0
+37,female,27.74,3,no,northwest,7281.5056,Healthy,Z00.00,Flu Shot,90686,,Urgent Care,Primary Care,0,1.0
+37,male,29.83,2,no,northeast,6406.4107,Depression,F32.9,EKG,93000,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+60,female,25.84,0,no,northwest,28923.13692,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Urgent Care,Endocrinology,2,3.0
+25,male,26.22,0,no,northeast,2721.3208,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+62,female,26.29,0,yes,southeast,27808.7251,Depression,F32.9,Colonoscopy,45378,SNRIs,Academic Medical Center,Psychiatry,3,1.0
+23,male,34.4,0,no,southwest,1826.843,Hypertension,I10,Flu Shot,90686,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+56,female,39.82,0,no,southeast,11090.7178,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Urgent Care,Cardiology,2,1.0
+27,male,42.13,0,yes,southeast,39611.7577,Heart Failure,I50.9,Chest X-Ray,71045,Digoxin,Academic Medical Center,Cardiology,3,4.0
+19,male,24.6,1,no,southwest,1837.237,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,0,1.0
+52,female,30.78,1,no,northeast,10797.3362,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,2,1.0
+23,male,23.845,0,no,northeast,2395.17155,Healthy,Z00.00,Office Visit,99213,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+56,male,40.3,0,no,southwest,10602.385,Hypertension,I10,Colonoscopy,45378,Diuretics,Urgent Care,Primary Care,2,1.0
+30,male,35.3,0,yes,southwest,36837.467,Heart Failure,I50.9,Chest X-Ray,71045,Diuretics,Specialty Clinic,Cardiology,3,2.0
+60,female,36.005,0,no,northeast,13228.84695,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Urgent Care,Cardiology,2,2.0
+30,female,32.4,1,no,southwest,4149.736,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Urgent Care,Orthopedics,1,1.0
+18,male,34.1,0,no,southeast,1137.011,Hypertension,I10,Flu Shot,90686,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+34,female,31.92,1,yes,northeast,37701.8768,Cancer (Breast),C50.919,Physical Therapy,97110,Chemotherapy,Specialty Clinic,Oncology,3,4.0
+37,male,28.025,2,no,northwest,6203.90175,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+59,female,27.72,3,no,southeast,14001.1338,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Academic Medical Center,Cardiology,1,2.0
+63,female,23.085,0,no,northeast,14451.83515,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+55,female,32.775,2,no,northwest,12268.63225,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Academic Medical Center,Cardiology,2,2.0
+23,male,17.385,1,no,northwest,2775.19215,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+31,male,36.3,2,yes,southwest,38711.0,Cancer (Prostate),C61,Physical Therapy,97110,Hormone Therapy,Community Hospital,Oncology,3,3.0
+22,male,35.6,0,yes,southwest,35585.576,Cancer (Breast),C50.919,Physical Therapy,97110,Chemotherapy,Urgent Care,Oncology,3,3.0
+18,female,26.315,0,no,northeast,2198.18985,Healthy,Z00.00,Office Visit,99213,Multivitamins,Urgent Care,Primary Care,0,1.0
+19,female,28.6,5,no,southwest,4687.797,Healthy,Z00.00,Blood Test (CBC),85025,,Academic Medical Center,Primary Care,0,1.0
+28,male,36.4,1,yes,southwest,51194.55914,Cancer (Prostate),C61,MRI Brain,70551,Hormone Therapy,Urgent Care,Oncology,3,5.0
+62,female,32.965,3,no,northwest,15612.19335,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Specialty Clinic,Pulmonology,2,2.0
+35,male,36.67,1,yes,northeast,39774.2763,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Community Hospital,Oncology,3,2.0
+60,male,39.9,0,yes,southwest,48173.361,Cancer (Breast),C50.919,MRI Brain,70551,Chemotherapy,Community Hospital,Oncology,4,3.0
+24,female,26.6,0,no,northeast,3046.062,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,0,1.0
+31,female,36.63,2,no,southeast,4949.7587,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Community Hospital,Orthopedics,1,1.0
+41,male,21.78,1,no,southeast,6272.4772,Depression,F32.9,Flu Shot,90686,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+37,female,30.8,2,no,southeast,6313.759,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+38,male,37.05,1,no,northeast,6079.6715,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Academic Medical Center,Cardiology,1,1.0
+55,male,37.3,0,no,southwest,20630.28351,Depression,F32.9,Physical Therapy,97110,SSRIs,Academic Medical Center,Psychiatry,3,2.0
+18,female,38.665,2,no,northeast,3393.35635,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,1,1.0
+28,female,34.77,0,no,northwest,3556.9223,Hypertension,I10,Flu Shot,90686,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+60,female,24.53,0,no,southeast,12629.8967,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Academic Medical Center,Cardiology,1,1.0
+36,male,35.2,1,yes,southeast,38709.176,Heart Failure,I50.9,Colonoscopy,45378,Beta-blockers,Academic Medical Center,Cardiology,3,2.0
+18,female,35.625,0,no,northeast,2211.13075,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+21,female,33.63,2,no,northwest,3579.8287,Hypertension,I10,Flu Shot,90686,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+48,male,28.0,1,yes,southwest,23568.272,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Specialty Clinic,Endocrinology,3,2.0
+36,male,34.43,0,yes,southeast,37742.5757,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Community Hospital,Oncology,3,2.0
+40,female,28.69,3,no,northwest,8059.6791,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+58,male,36.955,2,yes,northwest,47496.49445,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+58,female,31.825,2,no,northeast,13607.36875,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+18,male,31.68,2,yes,southeast,34303.1672,Cancer (Breast),C50.919,Physical Therapy,97110,Chemotherapy,Community Hospital,Oncology,3,3.0
+53,female,22.88,1,yes,southeast,23244.7902,Diabetes,E11.9,Physical Therapy,97110,Insulin,Academic Medical Center,Endocrinology,3,3.0
+34,female,37.335,2,no,northwest,5989.52365,Hypertension,I10,Flu Shot,90686,Diuretics,Urgent Care,Primary Care,1,1.0
+43,male,27.36,3,no,northeast,8606.2174,Healthy,Z00.00,EKG,93000,,Urgent Care,Primary Care,1,1.0
+25,male,33.66,4,no,southeast,4504.6624,Hypertension,I10,EKG,93000,Beta-blockers,Urgent Care,Primary Care,1,1.0
+64,male,24.7,1,no,northwest,30166.61817,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Academic Medical Center,Oncology,2,4.0
+28,female,25.935,1,no,northwest,4133.64165,Healthy,Z00.00,EKG,93000,,Urgent Care,Primary Care,0,1.0
+20,female,22.42,0,yes,northwest,14711.7438,Asthma,J45.909,Chest X-Ray,71045,Inhaled Steroids,Community Hospital,Pulmonology,1,1.0
+19,female,28.9,0,no,southwest,1743.214,Depression,F32.9,EKG,93000,SSRIs,Urgent Care,Psychiatry,0,1.0
+61,female,39.1,2,no,southwest,14235.072,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+40,male,26.315,1,no,northwest,6389.37785,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+40,female,36.19,0,no,southeast,5920.1041,Hypertension,I10,EKG,93000,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+28,male,23.98,3,yes,southeast,17663.1442,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Academic Medical Center,Pulmonology,1,2.0
+27,female,24.75,0,yes,southeast,16577.7795,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+31,male,28.5,5,no,northeast,6799.458,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,0,1.0
+53,female,28.1,3,no,southwest,11741.726,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+58,male,32.01,1,no,southeast,11946.6259,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Urgent Care,Orthopedics,2,2.0
+44,male,27.4,2,no,southwest,7726.854,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Community Hospital,Psychiatry,1,1.0
+57,male,34.01,0,no,northwest,11356.6609,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,2,1.0
+29,female,29.59,1,no,southeast,3947.4131,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Urgent Care,Psychiatry,0,1.0
+21,male,35.53,0,no,southeast,1532.4697,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Community Hospital,Cardiology,1,1.0
+22,female,39.805,0,no,northeast,2755.02095,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Urgent Care,Cardiology,1,1.0
+41,female,32.965,0,no,northwest,6571.02435,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Community Hospital,Orthopedics,2,1.0
+31,male,26.885,1,no,northeast,4441.21315,Healthy,Z00.00,Flu Shot,90686,,Specialty Clinic,Primary Care,0,1.0
+45,female,38.285,0,no,northeast,7935.29115,Hypertension,I10,Flu Shot,90686,Beta-blockers,Urgent Care,Primary Care,2,1.0
+22,male,37.62,1,yes,southeast,37165.1638,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Specialty Clinic,Oncology,3,3.0
+48,female,41.23,4,no,northwest,11033.6617,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Urgent Care,Cardiology,2,2.0
+37,female,34.8,2,yes,southwest,39836.519,Heart Failure,I50.9,Chest X-Ray,71045,Digoxin,Urgent Care,Cardiology,3,2.0
+45,male,22.895,2,yes,northwest,21098.55405,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Urgent Care,Endocrinology,3,1.0
+57,female,31.16,0,yes,northwest,43578.9394,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Urgent Care,Oncology,4,5.0
+56,female,27.2,0,no,southwest,11073.176,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Specialty Clinic,Cardiology,1,2.0
+46,female,27.74,0,no,northwest,8026.6666,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,1,1.0
+55,female,26.98,0,no,northwest,11082.5772,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,1,1.0
+21,female,39.49,0,no,southeast,2026.9741,Hypertension,I10,EKG,93000,Diuretics,Urgent Care,Primary Care,1,1.0
+53,female,24.795,1,no,northwest,10942.13205,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Urgent Care,Primary Care,1,2.0
+59,male,29.83,3,yes,northeast,30184.9367,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Urgent Care,Oncology,3,4.0
+35,male,34.77,2,no,northwest,5729.0053,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+64,female,31.3,2,yes,southwest,47291.055,Heart Failure,I50.9,Knee Replacement,27447,Digoxin,Urgent Care,Cardiology,4,4.0
+28,female,37.62,1,no,southeast,3766.8838,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,1,1.0
+54,female,30.8,3,no,southwest,12105.32,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Specialty Clinic,Cardiology,2,1.0
+55,male,38.28,0,no,southeast,10226.2842,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Specialty Clinic,Cardiology,2,2.0
+56,male,19.95,0,yes,northeast,22412.6485,Diabetes,E11.9,Physical Therapy,97110,Insulin,Urgent Care,Endocrinology,3,3.0
+38,male,19.3,0,yes,southwest,15820.699,Depression,F32.9,Physical Therapy,97110,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+41,female,31.6,0,no,southwest,6186.127,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,2,1.0
+30,male,25.46,0,no,northeast,3645.0894,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+18,female,30.115,0,no,northeast,21344.8467,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Community Hospital,Endocrinology,2,3.0
+61,female,29.92,3,yes,southeast,30942.1918,Heart Failure,I50.9,Chest X-Ray,71045,Diuretics,Specialty Clinic,Cardiology,3,2.0
+34,female,27.5,1,no,southwest,5003.853,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+20,male,28.025,1,yes,northwest,17560.37975,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Specialty Clinic,Endocrinology,1,1.0
+19,female,28.4,1,no,southwest,2331.519,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+26,male,30.875,2,no,northwest,3877.30425,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Specialty Clinic,Cardiology,1,1.0
+29,male,27.94,0,no,southeast,2867.1196,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+63,male,35.09,0,yes,southeast,47055.5321,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+54,male,33.63,1,no,northwest,10825.2537,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Academic Medical Center,Primary Care,2,2.0
+55,female,29.7,2,no,southwest,11881.358,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Urgent Care,Cardiology,1,1.0
+37,male,30.8,0,no,southwest,4646.759,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Community Hospital,Orthopedics,1,1.0
+21,female,35.72,0,no,northwest,2404.7338,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Academic Medical Center,Cardiology,1,1.0
+52,male,32.205,3,no,northeast,11488.31695,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Specialty Clinic,Cardiology,2,1.0
+60,male,28.595,0,no,northeast,30259.99556,Cancer (Breast),C50.919,Chest X-Ray,71045,Hormone Therapy,Academic Medical Center,Oncology,2,4.0
+58,male,49.06,0,no,southeast,11381.3254,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,2,1.0
+29,female,27.94,1,yes,southeast,19107.7796,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+49,female,27.17,0,no,southeast,8601.3293,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+37,female,23.37,2,no,northwest,6686.4313,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+44,male,37.1,2,no,southwest,7740.337,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+18,male,23.75,0,no,northeast,1705.6245,Depression,F32.9,Flu Shot,90686,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+20,female,28.975,0,no,northwest,2257.47525,Healthy,Z00.00,EKG,93000,Multivitamins,Urgent Care,Primary Care,0,1.0
+44,male,31.35,1,yes,northeast,39556.4945,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Specialty Clinic,Oncology,4,3.0
+47,female,33.915,3,no,northwest,10115.00885,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Specialty Clinic,Cardiology,2,1.0
+26,female,28.785,0,no,northeast,3385.39915,Depression,F32.9,Office Visit,99213,SNRIs,Community Hospital,Psychiatry,0,1.0
+19,female,28.3,0,yes,southwest,17081.08,Diabetes,E11.9,Physical Therapy,97110,Insulin,Academic Medical Center,Endocrinology,1,1.0
+52,female,37.4,0,no,southwest,9634.538,Hypertension,I10,Office Visit,99213,Diuretics,Community Hospital,Primary Care,2,1.0
+32,female,17.765,2,yes,northwest,32734.1863,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Community Hospital,Oncology,2,3.0
+38,male,34.7,2,no,southwest,6082.405,Osteoarthritis,M19.90,EKG,93000,Analgesics,Community Hospital,Orthopedics,1,1.0
+59,female,26.505,0,no,northeast,12815.44495,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,1,1.0
+61,female,22.04,0,no,northeast,13616.3586,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Urgent Care,Primary Care,1,2.0
+53,female,35.9,2,no,southwest,11163.568,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Community Hospital,Orthopedics,2,1.0
+19,male,25.555,0,no,northwest,1632.56445,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Urgent Care,Psychiatry,0,1.0
+20,female,28.785,0,no,northeast,2457.21115,Depression,F32.9,Office Visit,99213,SSRIs,Urgent Care,Psychiatry,0,1.0
+22,female,28.05,0,no,southeast,2155.6815,Asthma,J45.909,EKG,93000,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+19,male,34.1,0,no,southwest,1261.442,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,1,1.0
+22,male,25.175,0,no,northwest,2045.68525,Depression,F32.9,Flu Shot,90686,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+54,female,31.9,3,no,southeast,27322.73386,Depression,F32.9,Physical Therapy,97110,SNRIs,Specialty Clinic,Psychiatry,3,2.0
+22,female,36.0,0,no,southwest,2166.732,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Community Hospital,Cardiology,1,1.0
+34,male,22.42,2,no,northeast,27375.90478,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Specialty Clinic,Pulmonology,1,3.0
+26,male,32.49,1,no,northeast,3490.5491,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+34,male,25.3,2,yes,southeast,18972.495,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Community Hospital,Pulmonology,1,1.0
+29,male,29.735,2,no,northwest,18157.876,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Urgent Care,Pulmonology,0,2.0
+30,male,28.69,3,yes,northwest,20745.9891,Diabetes,E11.9,Physical Therapy,97110,Insulin,Academic Medical Center,Endocrinology,2,1.0
+29,female,38.83,3,no,southeast,5138.2567,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,1,1.0
+46,male,30.495,3,yes,northwest,40720.55105,Cancer (Prostate),C61,MRI Brain,70551,Radiation,Specialty Clinic,Oncology,4,3.0
+51,female,37.73,1,no,southeast,9877.6077,Hypertension,I10,EKG,93000,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+53,female,37.43,1,no,northwest,10959.6947,Hypertension,I10,Chest X-Ray,71045,Diuretics,Urgent Care,Primary Care,2,1.0
+19,male,28.4,1,no,southwest,1842.519,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+35,male,24.13,1,no,northwest,5125.2157,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,0,1.0
+48,male,29.7,0,no,southeast,7789.635,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,1,1.0
+32,female,37.145,3,no,northeast,6334.34355,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Community Hospital,Orthopedics,1,1.0
+42,female,23.37,0,yes,northeast,19964.7463,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Academic Medical Center,Pulmonology,2,1.0
+40,female,25.46,1,no,northeast,7077.1894,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+44,male,39.52,0,no,northwest,6948.7008,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+48,male,24.42,0,yes,southeast,21223.6758,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,3,1.0
+18,male,25.175,0,yes,northeast,15518.18025,Diabetes,E11.9,Physical Therapy,97110,Metformin,Specialty Clinic,Endocrinology,1,1.0
+30,male,35.53,0,yes,southeast,36950.2567,Cancer (Prostate),C61,Chest X-Ray,71045,Hormone Therapy,Academic Medical Center,Oncology,3,3.0
+50,female,27.83,3,no,southeast,19749.38338,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+42,female,26.6,0,yes,northwest,21348.706,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Academic Medical Center,Endocrinology,3,1.0
+18,female,36.85,0,yes,southeast,36149.4835,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Academic Medical Center,Oncology,3,2.0
+54,male,39.6,1,no,southwest,10450.552,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Community Hospital,Primary Care,2,2.0
+32,female,29.8,2,no,southwest,5152.134,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+37,male,29.64,0,no,northwest,5028.1466,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+47,male,28.215,4,no,northeast,10407.08585,Depression,F32.9,Colonoscopy,45378,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+20,female,37.0,5,no,southwest,4830.63,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Academic Medical Center,Primary Care,1,1.0
+32,female,33.155,3,no,northwest,6128.79745,Hypertension,I10,Flu Shot,90686,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+19,female,31.825,1,no,northwest,2719.27975,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Urgent Care,Primary Care,1,1.0
+27,male,18.905,3,no,northeast,4827.90495,Asthma,J45.909,Office Visit,99213,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+63,male,41.47,0,no,southeast,13405.3903,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+49,male,30.3,0,no,southwest,8116.68,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Urgent Care,Orthopedics,2,1.0
+18,male,15.96,0,no,northeast,1694.7964,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,0,1.0
+35,female,34.8,1,no,southwest,5246.047,Osteoarthritis,M19.90,EKG,93000,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+24,female,33.345,0,no,northwest,2855.43755,Osteoarthritis,M19.90,EKG,93000,Analgesics,Urgent Care,Orthopedics,1,1.0
+63,female,37.7,0,yes,southwest,48824.45,Heart Failure,I50.9,Appendectomy,44950,Diuretics,Academic Medical Center,Cardiology,4,5.0
+38,male,27.835,2,no,northwest,6455.86265,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Urgent Care,Primary Care,0,1.0
+54,male,29.2,1,no,southwest,10436.096,Hypertension,I10,Colonoscopy,45378,Diuretics,Academic Medical Center,Primary Care,1,2.0
+46,female,28.9,2,no,southwest,8823.279,Asthma,J45.909,Office Visit,99213,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+41,female,33.155,3,no,northeast,8538.28845,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,2,1.0
+58,male,28.595,0,no,northwest,11735.87905,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Academic Medical Center,Cardiology,1,1.0
+18,female,38.28,0,no,southeast,1631.8212,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Urgent Care,Cardiology,1,1.0
+22,male,19.95,3,no,northeast,4005.4225,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+44,female,26.41,0,no,northwest,7419.4779,Asthma,J45.909,EKG,93000,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+44,male,30.69,2,no,southeast,7731.4271,Hypertension,I10,EKG,93000,Beta-blockers,Urgent Care,Primary Care,2,1.0
+36,male,41.895,3,yes,northeast,43753.33705,Cancer (Prostate),C61,MRI Brain,70551,Hormone Therapy,Specialty Clinic,Oncology,3,4.0
+26,female,29.92,2,no,southeast,3981.9768,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+30,female,30.9,3,no,southwest,5325.651,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Urgent Care,Cardiology,1,1.0
+41,female,32.2,1,no,southwest,6775.961,Hypertension,I10,EKG,93000,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+29,female,32.11,2,no,northwest,4922.9159,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Community Hospital,Primary Care,1,1.0
+61,male,31.57,0,no,southeast,12557.6053,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+36,female,26.2,0,no,southwest,4883.866,Healthy,Z00.00,Flu Shot,90686,,Community Hospital,Primary Care,0,1.0
+25,male,25.74,0,no,southeast,2137.6536,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+56,female,26.6,1,no,northwest,12044.342,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,1,1.0
+18,male,34.43,0,no,southeast,1137.4697,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+19,male,30.59,0,no,northwest,1639.5631,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,1,1.0
+39,female,32.8,0,no,southwest,5649.715,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,1,1.0
+45,female,28.6,2,no,southeast,8516.829,Asthma,J45.909,EKG,93000,Inhaled Steroids,Specialty Clinic,Pulmonology,1,1.0
+51,female,18.05,0,no,northwest,9644.2525,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Specialty Clinic,Cardiology,1,1.0
+64,female,39.33,0,no,northeast,14901.5167,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Specialty Clinic,Cardiology,2,2.0
+19,female,32.11,0,no,northwest,2130.6759,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,1,1.0
+48,female,32.23,1,no,southeast,8871.1517,Hypertension,I10,EKG,93000,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+60,female,24.035,0,no,northwest,13012.20865,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,1,1.0
+27,female,36.08,0,yes,southeast,37133.8982,Heart Failure,I50.9,Colonoscopy,45378,Beta-blockers,Specialty Clinic,Cardiology,3,3.0
+46,male,22.3,0,no,southwest,7147.105,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+28,female,28.88,1,no,northeast,4337.7352,Depression,F32.9,Flu Shot,90686,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+59,male,26.4,0,no,southeast,11743.299,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Community Hospital,Primary Care,1,2.0
+35,male,27.74,2,yes,northeast,20984.0936,Depression,F32.9,Chest X-Ray,71045,SSRIs,Academic Medical Center,Psychiatry,2,2.0
+63,female,31.8,0,no,southwest,13880.949,Hypertension,I10,Physical Therapy,97110,Diuretics,Academic Medical Center,Primary Care,2,1.0
+40,male,41.23,1,no,northeast,6610.1097,Hypertension,I10,EKG,93000,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+20,male,33.0,1,no,southwest,1980.07,Hypertension,I10,EKG,93000,Beta-blockers,Urgent Care,Primary Care,1,1.0
+40,male,30.875,4,no,northwest,8162.71625,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Specialty Clinic,Primary Care,1,1.0
+24,male,28.5,2,no,northwest,3537.703,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,0,1.0
+34,female,26.73,1,no,southeast,5002.7827,Depression,F32.9,Flu Shot,90686,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+45,female,30.9,2,no,southwest,8520.026,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Urgent Care,Primary Care,2,1.0
+41,female,37.1,2,no,southwest,7371.772,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Urgent Care,Cardiology,2,1.0
+53,female,26.6,0,no,northwest,10355.641,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+27,male,23.1,0,no,southeast,2483.736,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+26,female,29.92,1,no,southeast,3392.9768,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+24,female,23.21,0,no,southeast,25081.76784,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Urgent Care,Endocrinology,1,3.0
+34,female,33.7,1,no,southwest,5012.471,Hyperlipidemia,E78.5,EKG,93000,Statins,Specialty Clinic,Cardiology,1,1.0
+53,female,33.25,0,no,northeast,10564.8845,Hypertension,I10,Physical Therapy,97110,Diuretics,Academic Medical Center,Primary Care,2,2.0
+32,male,30.8,3,no,southwest,5253.524,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,1,1.0
+19,male,34.8,0,yes,southwest,34779.615,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Urgent Care,Oncology,3,4.0
+42,male,24.64,0,yes,southeast,19515.5416,Depression,F32.9,Physical Therapy,97110,SSRIs,Academic Medical Center,Psychiatry,2,2.0
+55,male,33.88,3,no,southeast,11987.1682,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+28,male,38.06,0,no,southeast,2689.4954,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+58,female,41.91,0,no,southeast,24227.33724,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Community Hospital,Pulmonology,3,1.0
+41,female,31.635,1,no,northeast,7358.17565,Hypertension,I10,EKG,93000,Diuretics,Urgent Care,Primary Care,2,1.0
+47,male,25.46,2,no,northeast,9225.2564,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Urgent Care,Pulmonology,1,1.0
+42,female,36.195,1,no,northwest,7443.64305,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Community Hospital,Cardiology,2,1.0
+59,female,27.83,3,no,southeast,14001.2867,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Urgent Care,Orthopedics,1,1.0
+19,female,17.8,0,no,southwest,1727.785,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+59,male,27.5,1,no,southwest,12333.828,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Specialty Clinic,Cardiology,1,2.0
+39,male,24.51,2,no,northwest,6710.1919,Asthma,J45.909,Office Visit,99213,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+40,female,22.22,2,yes,southeast,19444.2658,Depression,F32.9,Physical Therapy,97110,SNRIs,Community Hospital,Psychiatry,1,2.0
+18,female,26.73,0,no,southeast,1615.7667,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+31,male,38.39,2,no,southeast,4463.2051,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+19,male,29.07,0,yes,northwest,17352.6803,Diabetes,E11.9,Colonoscopy,45378,Insulin,Community Hospital,Endocrinology,1,1.0
+44,male,38.06,1,no,southeast,7152.6714,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Community Hospital,Cardiology,2,1.0
+23,female,36.67,2,yes,northeast,38511.6283,Heart Failure,I50.9,Colonoscopy,45378,Diuretics,Specialty Clinic,Cardiology,3,3.0
+33,female,22.135,1,no,northeast,5354.07465,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,0,1.0
+55,female,26.8,1,no,southwest,35160.13457,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Urgent Care,Oncology,2,4.0
+40,male,35.3,3,no,southwest,7196.867,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+63,female,27.74,0,yes,northeast,29523.1656,Diabetes,E11.9,Colonoscopy,45378,Metformin,Academic Medical Center,Endocrinology,3,3.0
+54,male,30.02,0,no,northwest,24476.47851,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Academic Medical Center,Endocrinology,3,1.0
+60,female,38.06,0,no,southeast,12648.7034,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Community Hospital,Cardiology,2,1.0
+24,male,35.86,0,no,southeast,1986.9334,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Community Hospital,Orthopedics,1,1.0
+19,male,20.9,1,no,southwest,1832.094,Healthy,Z00.00,Office Visit,99213,Multivitamins,Community Hospital,Primary Care,0,1.0
+29,male,28.975,1,no,northeast,4040.55825,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+18,male,17.29,2,yes,northeast,12829.4551,Asthma,J45.909,Colonoscopy,45378,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+63,female,32.2,2,yes,southwest,47305.305,Heart Failure,I50.9,Appendectomy,44950,Beta-blockers,Community Hospital,Cardiology,4,4.0
+54,male,34.21,2,yes,southeast,44260.7499,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Academic Medical Center,Oncology,4,5.0
+27,male,30.3,3,no,southwest,4260.744,Hypertension,I10,Flu Shot,90686,Beta-blockers,Urgent Care,Primary Care,1,1.0
+50,male,31.825,0,yes,northeast,41097.16175,Heart Failure,I50.9,Knee Replacement,27447,Diuretics,Community Hospital,Cardiology,4,5.0
+55,female,25.365,3,no,northeast,13047.33235,Hypertension,I10,Physical Therapy,97110,Diuretics,Urgent Care,Primary Care,1,1.0
+56,male,33.63,0,yes,northwest,43921.1837,Heart Failure,I50.9,Knee Replacement,27447,Beta-blockers,Specialty Clinic,Cardiology,4,4.0
+38,female,40.15,0,no,southeast,5400.9805,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Specialty Clinic,Cardiology,1,1.0
+51,male,24.415,4,no,northwest,11520.09985,Hypertension,I10,Chest X-Ray,71045,Diuretics,Community Hospital,Primary Care,1,1.0
+19,male,31.92,0,yes,northwest,33750.2918,Cancer (Breast),C50.919,Chest X-Ray,71045,Hormone Therapy,Specialty Clinic,Oncology,3,4.0
+58,female,25.2,0,no,southwest,11837.16,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+20,female,26.84,1,yes,southeast,17085.2676,Depression,F32.9,Colonoscopy,45378,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+52,male,24.32,3,yes,northeast,24869.8368,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Specialty Clinic,Endocrinology,3,2.0
+19,male,36.955,0,yes,northwest,36219.40545,Cancer (Prostate),C61,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,3.0
+53,female,38.06,3,no,southeast,20462.99766,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Urgent Care,Pulmonology,3,1.0
+46,male,42.35,3,yes,southeast,46151.1245,Heart Failure,I50.9,Appendectomy,44950,Beta-blockers,Academic Medical Center,Cardiology,4,3.0
+40,male,19.8,1,yes,southeast,17179.522,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Urgent Care,Endocrinology,1,1.0
+59,female,32.395,3,no,northeast,14590.63205,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+45,male,30.2,1,no,southwest,7441.053,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Urgent Care,Cardiology,2,1.0
+49,male,25.84,1,no,northeast,9282.4806,Asthma,J45.909,EKG,93000,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+18,male,29.37,1,no,southeast,1719.4363,Depression,F32.9,Flu Shot,90686,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+50,male,34.2,2,yes,southwest,42856.838,Heart Failure,I50.9,Appendectomy,44950,Beta-blockers,Urgent Care,Cardiology,4,5.0
+41,male,37.05,2,no,northwest,7265.7025,Hypertension,I10,Flu Shot,90686,Diuretics,Academic Medical Center,Primary Care,2,1.0
+50,male,27.455,1,no,northeast,9617.66245,Depression,F32.9,EKG,93000,SSRIs,Community Hospital,Psychiatry,1,1.0
+25,male,27.55,0,no,northwest,2523.1695,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+47,female,26.6,2,no,northeast,9715.841,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Academic Medical Center,Primary Care,1,1.0
+19,male,20.615,2,no,northwest,2803.69785,Depression,F32.9,Office Visit,99213,SSRIs,Community Hospital,Psychiatry,0,1.0
+22,female,24.3,0,no,southwest,2150.469,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+59,male,31.79,2,no,southeast,12928.7911,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Academic Medical Center,Cardiology,2,1.0
+51,female,21.56,1,no,southeast,9855.1314,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Academic Medical Center,Primary Care,1,1.0
+40,female,28.12,1,yes,northeast,22331.5668,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Specialty Clinic,Endocrinology,2,2.0
+54,male,40.565,3,yes,northeast,48549.17835,Heart Failure,I50.9,Appendectomy,44950,Diuretics,Urgent Care,Cardiology,4,3.0
+30,male,27.645,1,no,northeast,4237.12655,Depression,F32.9,Office Visit,99213,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+55,female,32.395,1,no,northeast,11879.10405,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Urgent Care,Cardiology,2,1.0
+52,female,31.2,0,no,southwest,9625.92,Hypertension,I10,Flu Shot,90686,Diuretics,Academic Medical Center,Primary Care,2,1.0
+46,male,26.62,1,no,southeast,7742.1098,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,1,1.0
+46,female,48.07,2,no,northeast,9432.9253,Hyperlipidemia,E78.5,EKG,93000,Statins,Academic Medical Center,Cardiology,2,1.0
+63,female,26.22,0,no,northwest,14256.1928,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,1,1.0
+59,female,36.765,1,yes,northeast,47896.79135,Heart Failure,I50.9,MRI Brain,70551,Beta-blockers,Urgent Care,Cardiology,4,3.0
+52,male,26.4,3,no,southeast,25992.82104,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Specialty Clinic,Pulmonology,2,1.0
+28,female,33.4,0,no,southwest,3172.018,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Specialty Clinic,Cardiology,1,1.0
+29,male,29.64,1,no,northeast,20277.80751,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Urgent Care,Pulmonology,1,1.0
+25,male,45.54,2,yes,southeast,42112.2356,Cancer (Prostate),C61,Knee Replacement,27447,Radiation,Community Hospital,Oncology,3,5.0
+22,female,28.82,0,no,southeast,2156.7518,Asthma,J45.909,EKG,93000,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+25,male,26.8,3,no,southwest,3906.127,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Academic Medical Center,Primary Care,0,1.0
+18,male,22.99,0,no,northeast,1704.5681,Asthma,J45.909,EKG,93000,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+19,male,27.7,0,yes,southwest,16297.846,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Academic Medical Center,Endocrinology,1,2.0
+47,male,25.41,1,yes,southeast,21978.6769,Depression,F32.9,Colonoscopy,45378,SNRIs,Urgent Care,Psychiatry,3,3.0
+31,male,34.39,3,yes,northwest,38746.3551,Heart Failure,I50.9,Colonoscopy,45378,Beta-blockers,Academic Medical Center,Cardiology,3,2.0
+48,female,28.88,1,no,northwest,9249.4952,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+36,male,27.55,3,no,northeast,6746.7425,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+53,female,22.61,3,yes,northeast,24873.3849,Depression,F32.9,Chest X-Ray,71045,SNRIs,Urgent Care,Psychiatry,3,1.0
+56,female,37.51,2,no,southeast,12265.5069,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Specialty Clinic,Cardiology,2,2.0
+28,female,33.0,2,no,southeast,4349.462,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,1,1.0
+57,female,38.0,2,no,southwest,12646.207,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+29,male,33.345,2,no,northwest,19442.3535,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Academic Medical Center,Endocrinology,1,2.0
+28,female,27.5,2,no,southwest,20177.67113,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Specialty Clinic,Endocrinology,1,2.0
+30,female,33.33,1,no,southeast,4151.0287,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Community Hospital,Orthopedics,1,1.0
+58,male,34.865,0,no,northeast,11944.59435,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+41,female,33.06,2,no,northwest,7749.1564,Hypertension,I10,EKG,93000,Diuretics,Academic Medical Center,Primary Care,2,1.0
+50,male,26.6,0,no,southwest,8444.474,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,1,1.0
+19,female,24.7,0,no,southwest,1737.376,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+43,male,35.97,3,yes,southeast,42124.5153,Cancer (Prostate),C61,Appendectomy,44950,Radiation,Urgent Care,Oncology,4,5.0
+49,male,35.86,0,no,southeast,8124.4084,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+27,female,31.4,0,yes,southwest,34838.873,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,3.0
+52,male,33.25,0,no,northeast,9722.7695,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+50,male,32.205,0,no,northwest,8835.26495,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Urgent Care,Orthopedics,2,1.0
+54,male,32.775,0,no,northeast,10435.06525,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Community Hospital,Orthopedics,2,2.0
+44,female,27.645,0,no,northwest,7421.19455,Depression,F32.9,Office Visit,99213,SNRIs,Specialty Clinic,Psychiatry,1,1.0
+32,male,37.335,1,no,northeast,4667.60765,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Specialty Clinic,Cardiology,1,1.0
+34,male,25.27,1,no,northwest,4894.7533,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+26,female,29.64,4,no,northeast,24671.66334,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Community Hospital,Endocrinology,1,1.0
+34,male,30.8,0,yes,southwest,35491.64,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Urgent Care,Oncology,3,2.0
+57,male,40.945,0,no,northeast,11566.30055,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,2,2.0
+29,male,27.2,0,no,southwest,2866.091,Healthy,Z00.00,Flu Shot,90686,,Community Hospital,Primary Care,0,1.0
+40,male,34.105,1,no,northeast,6600.20595,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+27,female,23.21,1,no,southeast,3561.8889,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+45,male,36.48,2,yes,northwest,42760.5022,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Urgent Care,Oncology,4,4.0
+64,female,33.8,1,yes,southwest,47928.03,Cancer (Breast),C50.919,Appendectomy,44950,Hormone Therapy,Specialty Clinic,Oncology,4,4.0
+52,male,36.7,0,no,southwest,9144.565,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,2,1.0
+61,female,36.385,1,yes,northeast,48517.56315,Cancer (Breast),C50.919,Appendectomy,44950,Chemotherapy,Specialty Clinic,Oncology,4,4.0
+52,male,27.36,0,yes,northwest,24393.6224,Depression,F32.9,Colonoscopy,45378,SSRIs,Urgent Care,Psychiatry,3,1.0
+61,female,31.16,0,no,northwest,13429.0354,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,2,1.0
+56,female,28.785,0,no,northeast,11658.37915,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Urgent Care,Primary Care,1,1.0
+43,female,35.72,2,no,northeast,19144.57652,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Urgent Care,Pulmonology,2,1.0
+64,male,34.5,0,no,southwest,13822.803,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,2,1.0
+60,male,25.74,0,no,southeast,12142.5786,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,1,1.0
+62,male,27.55,1,no,northwest,13937.6665,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,1,2.0
+50,male,32.3,1,yes,northeast,41919.097,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Academic Medical Center,Oncology,4,3.0
+46,female,27.72,1,no,southeast,8232.6388,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+24,female,27.6,0,no,southwest,18955.22017,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Academic Medical Center,Pulmonology,0,1.0
+62,male,30.02,0,no,northwest,13352.0998,Hypertension,I10,Chest X-Ray,71045,Diuretics,Specialty Clinic,Primary Care,2,1.0
+60,female,27.55,0,no,northeast,13217.0945,Hypertension,I10,Chest X-Ray,71045,Diuretics,Academic Medical Center,Primary Care,1,2.0
+63,male,36.765,0,no,northeast,13981.85035,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,2,1.0
+49,female,41.47,4,no,southeast,10977.2063,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,2,2.0
+34,female,29.26,3,no,southeast,6184.2994,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+33,male,35.75,2,no,southeast,4889.9995,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+46,male,33.345,1,no,northeast,8334.45755,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Urgent Care,Orthopedics,2,1.0
+36,female,29.92,1,no,southeast,5478.0368,Healthy,Z00.00,EKG,93000,,Urgent Care,Primary Care,0,1.0
+19,male,27.835,0,no,northwest,1635.73365,Depression,F32.9,Office Visit,99213,SNRIs,Community Hospital,Psychiatry,0,1.0
+57,female,23.18,0,no,northwest,11830.6072,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Community Hospital,Cardiology,1,2.0
+50,female,25.6,0,no,southwest,8932.084,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+30,female,27.7,0,no,southwest,3554.203,Depression,F32.9,Flu Shot,90686,SSRIs,Urgent Care,Psychiatry,0,1.0
+33,male,35.245,0,no,northeast,12404.8791,Hypertension,I10,Colonoscopy,45378,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+18,female,38.28,0,no,southeast,14133.03775,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Urgent Care,Orthopedics,1,1.0
+46,male,27.6,0,no,southwest,24603.04837,Depression,F32.9,Colonoscopy,45378,SNRIs,Urgent Care,Psychiatry,2,1.0
+46,male,43.89,3,no,southeast,8944.1151,Osteoarthritis,M19.90,EKG,93000,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+47,male,29.83,3,no,northwest,9620.3307,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Specialty Clinic,Pulmonology,1,1.0
+23,male,41.91,0,no,southeast,1837.2819,Hypertension,I10,Flu Shot,90686,Diuretics,Specialty Clinic,Primary Care,1,1.0
+18,female,20.79,0,no,southeast,1607.5101,Depression,F32.9,EKG,93000,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+48,female,32.3,2,no,northeast,10043.249,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Urgent Care,Cardiology,2,1.0
+35,male,30.5,1,no,southwest,4751.07,Hypertension,I10,Office Visit,99213,Beta-blockers,Urgent Care,Primary Care,1,1.0
+19,female,21.7,0,yes,southwest,13844.506,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Community Hospital,Pulmonology,1,2.0
+21,female,26.4,1,no,southwest,2597.779,Asthma,J45.909,EKG,93000,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+21,female,21.89,2,no,southeast,3180.5101,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+49,female,30.78,1,no,northeast,9778.3472,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,2,1.0
+56,female,32.3,3,no,northeast,13430.265,Hypertension,I10,Physical Therapy,97110,Diuretics,Specialty Clinic,Primary Care,2,1.0
+42,female,24.985,2,no,northwest,8017.06115,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,1,1.0
+44,male,32.015,2,no,northwest,8116.26885,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,2,1.0
+18,male,30.4,3,no,northeast,3481.868,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,1,1.0
+61,female,21.09,0,no,northwest,13415.0381,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Urgent Care,Cardiology,1,1.0
+57,female,22.23,0,no,northeast,12029.2867,Hypertension,I10,Colonoscopy,45378,Diuretics,Community Hospital,Primary Care,1,1.0
+42,female,33.155,1,no,northeast,7639.41745,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Urgent Care,Orthopedics,2,1.0
+26,male,32.9,2,yes,southwest,36085.219,Heart Failure,I50.9,Chest X-Ray,71045,Beta-blockers,Urgent Care,Cardiology,3,4.0
+20,male,33.33,0,no,southeast,1391.5287,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Community Hospital,Cardiology,1,1.0
+23,female,28.31,0,yes,northwest,18033.9679,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Academic Medical Center,Pulmonology,1,2.0
+39,female,24.89,3,yes,northeast,21659.9301,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Academic Medical Center,Pulmonology,2,3.0
+24,male,40.15,0,yes,southeast,38126.2465,Heart Failure,I50.9,Chest X-Ray,71045,Diuretics,Community Hospital,Cardiology,3,4.0
+64,female,30.115,3,no,northwest,16455.70785,Depression,F32.9,Physical Therapy,97110,SSRIs,Urgent Care,Psychiatry,2,2.0
+62,male,31.46,1,no,southeast,27000.98473,Diabetes,E11.9,Colonoscopy,45378,Insulin,Community Hospital,Endocrinology,3,1.0
+27,female,17.955,2,yes,northeast,15006.57945,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Urgent Care,Pulmonology,1,1.0
+55,male,30.685,0,yes,northeast,42303.69215,Heart Failure,I50.9,Knee Replacement,27447,Digoxin,Academic Medical Center,Cardiology,4,3.0
+55,male,33.0,0,no,southeast,20781.48892,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Specialty Clinic,Pulmonology,3,2.0
+35,female,43.34,2,no,southeast,5846.9176,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Urgent Care,Orthopedics,1,1.0
+44,male,22.135,2,no,northeast,8302.53565,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Urgent Care,Primary Care,1,1.0
+19,male,34.4,0,no,southwest,1261.859,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+58,female,39.05,0,no,southeast,11856.4115,Hypertension,I10,Colonoscopy,45378,Diuretics,Community Hospital,Primary Care,2,1.0
+50,male,25.365,2,no,northwest,30284.64294,Cancer (Breast),C50.919,Colonoscopy,45378,Hormone Therapy,Community Hospital,Oncology,2,3.0
+26,female,22.61,0,no,northwest,3176.8159,Depression,F32.9,EKG,93000,SSRIs,Urgent Care,Psychiatry,0,1.0
+24,female,30.21,3,no,northwest,4618.0799,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Urgent Care,Orthopedics,1,1.0
+48,male,35.625,4,no,northeast,10736.87075,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Community Hospital,Orthopedics,2,1.0
+19,female,37.43,0,no,northwest,2138.0707,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+48,male,31.445,1,no,northeast,8964.06055,Hypertension,I10,EKG,93000,Diuretics,Community Hospital,Primary Care,2,1.0
+49,male,31.35,1,no,northeast,9290.1395,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Urgent Care,Cardiology,2,1.0
+46,female,32.3,2,no,northeast,9411.005,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,2,1.0
+46,male,19.855,0,no,northwest,7526.70645,Asthma,J45.909,Office Visit,99213,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+43,female,34.4,3,no,southwest,8522.003,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,2,1.0
+21,male,31.02,0,no,southeast,16586.49771,Depression,F32.9,Colonoscopy,45378,SNRIs,Urgent Care,Psychiatry,1,2.0
+64,male,25.6,2,no,southwest,14988.432,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,1,2.0
+18,female,38.17,0,no,southeast,1631.6683,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Community Hospital,Orthopedics,1,1.0
+51,female,20.6,0,no,southwest,9264.797,Hypertension,I10,EKG,93000,Beta-blockers,Community Hospital,Primary Care,1,1.0
+47,male,47.52,1,no,southeast,8083.9198,Hypertension,I10,Office Visit,99213,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+64,female,32.965,0,no,northwest,14692.66935,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Urgent Care,Cardiology,2,2.0
+49,male,32.3,3,no,northwest,10269.46,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,2,1.0
+31,male,20.4,0,no,southwest,3260.199,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,0,1.0
+52,female,38.38,2,no,northeast,11396.9002,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+33,female,24.31,0,no,southeast,4185.0979,Healthy,Z00.00,EKG,93000,,Academic Medical Center,Primary Care,0,1.0
+47,female,23.6,1,no,southwest,8539.671,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+38,male,21.12,3,no,southeast,6652.5288,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+32,male,30.03,1,no,southeast,4074.4537,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Academic Medical Center,Cardiology,1,1.0
+19,male,17.48,0,no,northwest,1621.3402,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+44,female,20.235,1,yes,northeast,19594.80965,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Urgent Care,Pulmonology,2,2.0
+26,female,17.195,2,yes,northeast,14455.64405,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+25,male,23.9,5,no,southwest,5080.096,Asthma,J45.909,EKG,93000,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+19,female,35.15,0,no,northwest,2134.9015,Hypertension,I10,Flu Shot,90686,Diuretics,Academic Medical Center,Primary Care,1,1.0
+43,female,35.64,1,no,southeast,7345.7266,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Urgent Care,Primary Care,2,1.0
+52,male,34.1,0,no,southeast,9140.951,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Community Hospital,Orthopedics,2,1.0
+36,female,22.6,2,yes,southwest,18608.262,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,1,2.0
+64,male,39.16,1,no,southeast,14418.2804,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Specialty Clinic,Orthopedics,2,2.0
+63,female,26.98,0,yes,northwest,28950.4692,Depression,F32.9,Chest X-Ray,71045,SNRIs,Academic Medical Center,Psychiatry,3,2.0
+64,male,33.88,0,yes,southeast,46889.2612,Cancer (Prostate),C61,MRI Brain,70551,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+61,male,35.86,0,yes,southeast,46599.1084,Cancer (Prostate),C61,MRI Brain,70551,Hormone Therapy,Specialty Clinic,Oncology,4,4.0
+40,male,32.775,1,yes,northeast,39125.33225,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Community Hospital,Cardiology,3,4.0
+25,male,30.59,0,no,northeast,2727.3951,Hypertension,I10,Flu Shot,90686,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+48,male,30.2,2,no,southwest,8968.33,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+45,male,24.31,5,no,southeast,9788.8659,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Specialty Clinic,Primary Care,1,1.0
+38,female,27.265,1,no,northeast,6555.07035,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+18,female,29.165,0,no,northeast,7323.734819,Depression,F32.9,Office Visit,99213,SSRIs,Community Hospital,Psychiatry,0,1.0
+21,female,16.815,1,no,northeast,3167.45585,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+27,female,30.4,3,no,northwest,18804.7524,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Urgent Care,Pulmonology,1,2.0
+19,male,33.1,0,no,southwest,23082.95533,Depression,F32.9,Physical Therapy,97110,SNRIs,Specialty Clinic,Psychiatry,2,1.0
+29,female,20.235,2,no,northwest,4906.40965,Healthy,Z00.00,EKG,93000,Multivitamins,Community Hospital,Primary Care,0,1.0
+42,male,26.9,0,no,southwest,5969.723,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Urgent Care,Pulmonology,1,1.0
+60,female,30.5,0,no,southwest,12638.195,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Urgent Care,Cardiology,2,1.0
+31,male,28.595,1,no,northwest,4243.59005,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,0,1.0
+60,male,33.11,3,no,southeast,13919.8229,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Academic Medical Center,Cardiology,2,1.0
+22,male,31.73,0,no,northeast,2254.7967,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Community Hospital,Cardiology,1,1.0
+35,male,28.9,3,no,southwest,5926.846,Depression,F32.9,EKG,93000,SNRIs,Community Hospital,Psychiatry,0,1.0
+52,female,46.75,5,no,southeast,12592.5345,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,2,1.0
+26,male,29.45,0,no,northeast,2897.3235,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+31,female,32.68,1,no,northwest,4738.2682,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Academic Medical Center,Cardiology,1,1.0
+33,female,33.5,0,yes,southwest,37079.372,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Specialty Clinic,Oncology,3,4.0
+18,male,43.01,0,no,southeast,1149.3959,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Urgent Care,Cardiology,1,1.0
+59,female,36.52,1,no,southeast,28287.89766,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,3,3.0
+56,male,26.695,1,yes,northwest,26109.32905,Depression,F32.9,Colonoscopy,45378,SSRIs,Community Hospital,Psychiatry,3,2.0
+45,female,33.1,0,no,southwest,7345.084,Hypertension,I10,Office Visit,99213,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+60,male,29.64,0,no,northeast,12730.9996,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+56,female,25.65,0,no,northwest,11454.0215,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,1,1.0
+40,female,29.6,0,no,southwest,5910.944,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+35,male,38.6,1,no,southwest,4762.329,Hypertension,I10,Office Visit,99213,Beta-blockers,Community Hospital,Primary Care,1,1.0
+39,male,29.6,4,no,southwest,7512.267,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+30,male,24.13,1,no,northwest,4032.2407,Asthma,J45.909,EKG,93000,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+24,male,23.4,0,no,southwest,1969.614,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,0,1.0
+20,male,29.735,0,no,northwest,1769.53165,Asthma,J45.909,Office Visit,99213,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+32,male,46.53,2,no,southeast,4686.3887,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,1,1.0
+59,male,37.4,0,no,southwest,21797.0004,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Urgent Care,Endocrinology,3,2.0
+55,female,30.14,2,no,southeast,11881.9696,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,2,2.0
+57,female,30.495,0,no,northwest,11840.77505,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Academic Medical Center,Cardiology,2,2.0
+56,male,39.6,0,no,southwest,10601.412,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,2,1.0
+40,female,33.0,3,no,southeast,7682.67,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Urgent Care,Orthopedics,1,1.0
+49,female,36.63,3,no,southeast,10381.4787,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Community Hospital,Orthopedics,2,1.0
+42,male,30.0,0,yes,southwest,22144.032,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Urgent Care,Endocrinology,3,2.0
+62,female,38.095,2,no,northeast,15230.32405,Depression,F32.9,Physical Therapy,97110,SNRIs,Community Hospital,Psychiatry,2,1.0
+56,male,25.935,0,no,northeast,11165.41765,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,1,2.0
+19,male,25.175,0,no,northwest,1632.03625,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+30,female,28.38,1,yes,southeast,19521.9682,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,1,1.0
+60,female,28.7,1,no,southwest,13224.693,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Academic Medical Center,Cardiology,1,2.0
+56,female,33.82,2,no,northwest,12643.3778,Hypertension,I10,Physical Therapy,97110,Diuretics,Specialty Clinic,Primary Care,2,1.0
+28,female,24.32,1,no,northeast,23288.9284,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+18,female,24.09,1,no,southeast,2201.0971,Depression,F32.9,Flu Shot,90686,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+27,male,32.67,0,no,southeast,2497.0383,Hyperlipidemia,E78.5,EKG,93000,Statins,Specialty Clinic,Cardiology,1,1.0
+18,female,30.115,0,no,northeast,2203.47185,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Academic Medical Center,Primary Care,1,1.0
+19,female,29.8,0,no,southwest,1744.465,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+47,female,33.345,0,no,northeast,20878.78443,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Specialty Clinic,Pulmonology,3,1.0
+54,male,25.1,3,yes,southwest,25382.297,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Specialty Clinic,Endocrinology,3,2.0
+61,male,28.31,1,yes,northwest,28868.6639,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Specialty Clinic,Pulmonology,3,1.0
+24,male,28.5,0,yes,northeast,35147.52848,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Community Hospital,Cardiology,2,4.0
+25,male,35.625,0,no,northwest,2534.39375,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,1,1.0
+21,male,36.85,0,no,southeast,1534.3045,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+23,male,32.56,0,no,southeast,1824.2854,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+63,male,41.325,3,no,northwest,15555.18875,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Urgent Care,Pulmonology,2,1.0
+49,male,37.51,2,no,southeast,9304.7019,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+18,female,31.35,0,no,southeast,1622.1885,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+51,female,39.5,1,no,southwest,9880.068,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+48,male,34.3,3,no,southwest,9563.029,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+31,female,31.065,0,no,northeast,4347.02335,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Community Hospital,Orthopedics,1,1.0
+54,female,21.47,3,no,northwest,12475.3513,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Urgent Care,Cardiology,1,1.0
+19,male,28.7,0,no,southwest,1253.936,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+44,female,38.06,0,yes,southeast,48885.13561,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+53,male,31.16,1,no,northwest,10461.9794,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Specialty Clinic,Cardiology,2,2.0
+19,female,32.9,0,no,southwest,1748.774,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+61,female,25.08,0,no,southeast,24513.09126,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Community Hospital,Pulmonology,2,1.0
+18,female,25.08,0,no,northeast,2196.4732,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+61,male,43.4,0,no,southwest,12574.049,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Specialty Clinic,Cardiology,2,1.0
+21,male,25.7,4,yes,southwest,17942.106,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Academic Medical Center,Pulmonology,1,1.0
+20,male,27.93,0,no,northeast,1967.0227,Asthma,J45.909,Office Visit,99213,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+31,female,23.6,2,no,southwest,4931.647,Asthma,J45.909,Office Visit,99213,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+45,male,28.7,2,no,southwest,8027.968,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Community Hospital,Psychiatry,1,1.0
+44,female,23.98,2,no,southeast,8211.1002,Asthma,J45.909,Office Visit,99213,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+62,female,39.2,0,no,southwest,13470.86,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Community Hospital,Primary Care,2,2.0
+29,male,34.4,0,yes,southwest,36197.699,Heart Failure,I50.9,Physical Therapy,97110,Beta-blockers,Specialty Clinic,Cardiology,3,2.0
+43,male,26.03,0,no,northeast,6837.3687,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,1,1.0
+51,male,23.21,1,yes,southeast,22218.1149,Depression,F32.9,Physical Therapy,97110,SNRIs,Urgent Care,Psychiatry,3,2.0
+19,male,30.25,0,yes,southeast,32548.3405,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Specialty Clinic,Oncology,3,2.0
+38,female,28.93,1,no,southeast,5974.3847,Depression,F32.9,Flu Shot,90686,SNRIs,Community Hospital,Psychiatry,0,1.0
+37,male,30.875,3,no,northwest,6796.86325,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,1,1.0
+22,male,31.35,1,no,northwest,2643.2685,Hypertension,I10,Office Visit,99213,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+21,male,23.75,2,no,northwest,3077.0955,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Community Hospital,Primary Care,0,1.0
+24,female,25.27,0,no,northeast,3044.2133,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+57,female,28.7,0,no,southwest,11455.28,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Specialty Clinic,Cardiology,1,1.0
+56,male,32.11,1,no,northeast,11763.0009,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,2,2.0
+27,male,33.66,0,no,southeast,2498.4144,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+51,male,22.42,0,no,northeast,9361.3268,Hypertension,I10,Office Visit,99213,Diuretics,Academic Medical Center,Primary Care,1,1.0
+19,male,30.4,0,no,southwest,1256.299,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Academic Medical Center,Cardiology,1,1.0
+39,male,28.3,1,yes,southwest,21082.16,Diabetes,E11.9,Colonoscopy,45378,Insulin,Specialty Clinic,Endocrinology,2,2.0
+58,male,35.7,0,no,southwest,11362.755,Hypertension,I10,Physical Therapy,97110,Diuretics,Specialty Clinic,Primary Care,2,2.0
+20,male,35.31,1,no,southeast,27724.28875,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,2,1.0
+45,male,30.495,2,no,northwest,8413.46305,Hypertension,I10,EKG,93000,Diuretics,Urgent Care,Primary Care,2,1.0
+35,female,31.0,1,no,southwest,5240.765,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+31,male,30.875,0,no,northeast,3857.75925,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Community Hospital,Orthopedics,1,1.0
+50,female,27.36,0,no,northeast,25656.57526,Depression,F32.9,Chest X-Ray,71045,SNRIs,Urgent Care,Psychiatry,2,2.0
+32,female,44.22,0,no,southeast,3994.1778,Hypertension,I10,EKG,93000,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+51,female,33.915,0,no,northeast,9866.30485,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+38,female,37.73,0,no,southeast,5397.6167,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+42,male,26.07,1,yes,southeast,38245.59327,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Academic Medical Center,Oncology,3,4.0
+18,female,33.88,0,no,southeast,11482.63485,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+19,female,30.59,2,no,northwest,24059.68019,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Academic Medical Center,Pulmonology,2,3.0
+51,female,25.8,1,no,southwest,9861.025,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+46,male,39.425,1,no,northeast,8342.90875,Hypertension,I10,Office Visit,99213,Diuretics,Urgent Care,Primary Care,2,1.0
+18,male,25.46,0,no,northeast,1708.0014,Depression,F32.9,Office Visit,99213,SSRIs,Urgent Care,Psychiatry,0,1.0
+57,male,42.13,1,yes,southeast,48675.5177,Cancer (Breast),C50.919,MRI Brain,70551,Chemotherapy,Specialty Clinic,Oncology,4,3.0
+62,female,31.73,0,no,northeast,14043.4767,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Specialty Clinic,Cardiology,2,2.0
+59,male,29.7,2,no,southeast,12925.886,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Community Hospital,Orthopedics,1,2.0
+37,male,36.19,0,no,southeast,19214.70553,Depression,F32.9,Colonoscopy,45378,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+64,male,40.48,0,no,southeast,13831.1152,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Urgent Care,Cardiology,2,2.0
+38,male,28.025,1,no,northeast,6067.12675,Depression,F32.9,Flu Shot,90686,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+33,female,38.9,3,no,southwest,5972.378,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+46,female,30.2,2,no,southwest,8825.086,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,2,1.0
+46,female,28.05,1,no,southeast,8233.0975,Depression,F32.9,Flu Shot,90686,SSRIs,Urgent Care,Psychiatry,1,1.0
+53,male,31.35,0,no,southeast,27346.04207,Depression,F32.9,Colonoscopy,45378,SSRIs,Urgent Care,Psychiatry,3,1.0
+34,female,38.0,3,no,southwest,6196.448,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+20,female,31.79,2,no,southeast,3056.3881,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+63,female,36.3,0,no,southeast,13887.204,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Community Hospital,Cardiology,2,1.0
+54,female,47.41,0,yes,southeast,63770.42801,Cancer (Breast),C50.919,Appendectomy,44950,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+54,male,30.21,0,no,northwest,10231.4999,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Academic Medical Center,Primary Care,2,2.0
+49,male,25.84,2,yes,northwest,23807.2406,Depression,F32.9,Chest X-Ray,71045,SNRIs,Academic Medical Center,Psychiatry,3,2.0
+28,male,35.435,0,no,northeast,3268.84665,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,1,1.0
+54,female,46.7,2,no,southwest,11538.421,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Community Hospital,Orthopedics,2,1.0
+25,female,28.595,0,no,northeast,3213.62205,Asthma,J45.909,EKG,93000,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+43,female,46.2,0,yes,southeast,45863.205,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Urgent Care,Oncology,4,4.0
+63,male,30.8,0,no,southwest,13390.559,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,2,1.0
+32,female,28.93,0,no,southeast,3972.9247,Healthy,Z00.00,Flu Shot,90686,,Specialty Clinic,Primary Care,0,1.0
+62,male,21.4,0,no,southwest,12957.118,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+52,female,31.73,2,no,northwest,11187.6567,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+25,female,41.325,0,no,northeast,17878.90068,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+28,male,23.8,2,no,southwest,3847.674,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+46,male,33.44,1,no,northeast,8334.5896,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Specialty Clinic,Cardiology,2,1.0
+34,male,34.21,0,no,southeast,3935.1799,Hypertension,I10,EKG,93000,Beta-blockers,Urgent Care,Primary Care,1,1.0
+35,female,34.105,3,yes,northwest,39983.42595,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Community Hospital,Oncology,3,4.0
+19,male,35.53,0,no,northwest,1646.4297,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Community Hospital,Orthopedics,1,1.0
+46,female,19.95,2,no,northwest,9193.8385,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Specialty Clinic,Pulmonology,1,1.0
+54,female,32.68,0,no,northeast,10923.9332,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,2,2.0
+27,male,30.5,0,no,southwest,2494.022,Hypertension,I10,Flu Shot,90686,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+50,male,44.77,1,no,southeast,9058.7303,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+18,female,32.12,2,no,southeast,2801.2588,Hypertension,I10,EKG,93000,Diuretics,Academic Medical Center,Primary Care,1,1.0
+19,female,30.495,0,no,northwest,2128.43105,Hypertension,I10,EKG,93000,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+38,female,40.565,1,no,northwest,6373.55735,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+41,male,30.59,2,no,northwest,7256.7231,Hypertension,I10,Office Visit,99213,Beta-blockers,Community Hospital,Primary Care,2,1.0
+49,female,31.9,5,no,southwest,11552.904,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+48,male,40.565,2,yes,northwest,45702.02235,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Urgent Care,Oncology,4,3.0
+31,female,29.1,0,no,southwest,3761.292,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+18,female,37.29,1,no,southeast,2219.4451,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Urgent Care,Primary Care,1,1.0
+30,female,43.12,2,no,southeast,4753.6368,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+62,female,36.86,1,no,northeast,31620.00106,Cancer (Breast),C50.919,Chest X-Ray,71045,Hormone Therapy,Urgent Care,Oncology,3,2.0
+57,female,34.295,2,no,northeast,13224.05705,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Academic Medical Center,Cardiology,2,1.0
+58,female,27.17,0,no,northwest,12222.8983,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Community Hospital,Orthopedics,1,2.0
+22,male,26.84,0,no,southeast,1664.9996,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+31,female,38.095,1,yes,northeast,58571.07448,Cancer (Breast),C50.919,Appendectomy,44950,Chemotherapy,Community Hospital,Oncology,3,5.0
+52,male,30.2,1,no,southwest,9724.53,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+25,female,23.465,0,no,northeast,3206.49135,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+59,male,25.46,1,no,northeast,12913.9924,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+19,male,30.59,0,no,northwest,1639.5631,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Community Hospital,Orthopedics,1,1.0
+39,male,45.43,2,no,southeast,6356.2707,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Academic Medical Center,Cardiology,1,1.0
+32,female,23.65,1,no,southeast,17626.23951,Depression,F32.9,Chest X-Ray,71045,SNRIs,Specialty Clinic,Psychiatry,0,2.0
+19,male,20.7,0,no,southwest,1242.816,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+33,female,28.27,1,no,southeast,4779.6023,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+21,male,20.235,3,no,northeast,3861.20965,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,0,1.0
+34,female,30.21,1,yes,northwest,43943.8761,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Community Hospital,Oncology,3,5.0
+61,female,35.91,0,no,northeast,13635.6379,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Specialty Clinic,Cardiology,2,1.0
+38,female,30.69,1,no,southeast,5976.8311,Hypertension,I10,Flu Shot,90686,Diuretics,Community Hospital,Primary Care,1,1.0
+58,female,29.0,0,no,southwest,11842.442,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,1,1.0
+47,male,19.57,1,no,northwest,8428.0693,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+20,male,31.13,2,no,southeast,2566.4707,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Specialty Clinic,Cardiology,1,1.0
+21,female,21.85,1,yes,northeast,15359.1045,Depression,F32.9,Physical Therapy,97110,SNRIs,Specialty Clinic,Psychiatry,1,2.0
+41,male,40.26,0,no,southeast,5709.1644,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Specialty Clinic,Cardiology,2,1.0
+46,female,33.725,1,no,northeast,8823.98575,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Urgent Care,Primary Care,2,1.0
+42,female,29.48,2,no,southeast,7640.3092,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Community Hospital,Pulmonology,1,1.0
+34,female,33.25,1,no,northeast,5594.8455,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+43,male,32.6,2,no,southwest,7441.501,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+52,female,37.525,2,no,northwest,33471.97189,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Community Hospital,Oncology,3,3.0
+18,female,39.16,0,no,southeast,1633.0444,Hypertension,I10,Flu Shot,90686,Beta-blockers,Urgent Care,Primary Care,1,1.0
+51,male,31.635,0,no,northwest,9174.13565,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Community Hospital,Cardiology,2,1.0
+56,female,25.3,0,no,southwest,11070.535,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+64,female,39.05,3,no,southeast,16085.1275,Depression,F32.9,Colonoscopy,45378,SSRIs,Community Hospital,Psychiatry,2,1.0
+19,female,28.31,0,yes,northwest,17468.9839,Depression,F32.9,Chest X-Ray,71045,SNRIs,Community Hospital,Psychiatry,1,1.0
+51,female,34.1,0,no,southeast,9283.562,Osteoarthritis,M19.90,EKG,93000,Analgesics,Urgent Care,Orthopedics,2,1.0
+27,female,25.175,0,no,northeast,3558.62025,Depression,F32.9,Office Visit,99213,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+59,female,23.655,0,yes,northwest,25678.77845,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Community Hospital,Pulmonology,3,1.0
+28,male,26.98,2,no,northeast,4435.0942,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,0,1.0
+30,male,37.8,2,yes,southwest,39241.442,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Specialty Clinic,Oncology,3,3.0
+47,female,29.37,1,no,southeast,8547.6913,Asthma,J45.909,Office Visit,99213,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+38,female,34.8,2,no,southwest,6571.544,Osteoarthritis,M19.90,EKG,93000,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+18,female,33.155,0,no,northeast,2207.69745,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,1,1.0
+34,female,19.0,3,no,northeast,6753.038,Depression,F32.9,EKG,93000,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+20,female,33.0,0,no,southeast,1880.07,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+47,female,36.63,1,yes,southeast,42969.8527,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Specialty Clinic,Oncology,4,4.0
+56,female,28.595,0,no,northeast,11658.11505,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Academic Medical Center,Orthopedics,1,2.0
+49,male,25.6,2,yes,southwest,23306.547,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Community Hospital,Pulmonology,3,2.0
+19,female,33.11,0,yes,southeast,34439.8559,Cancer (Prostate),C61,Colonoscopy,45378,Radiation,Community Hospital,Oncology,3,4.0
+55,female,37.1,0,no,southwest,10713.644,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Community Hospital,Primary Care,2,1.0
+30,male,31.4,1,no,southwest,3659.346,Hypertension,I10,EKG,93000,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+37,male,34.1,4,yes,southwest,40182.246,Heart Failure,I50.9,MRI Brain,70551,Beta-blockers,Academic Medical Center,Cardiology,3,4.0
+49,female,21.3,1,no,southwest,9182.17,Depression,F32.9,EKG,93000,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+18,male,33.535,0,yes,northeast,34617.84065,Cancer (Breast),C50.919,Physical Therapy,97110,Chemotherapy,Academic Medical Center,Oncology,3,2.0
+59,male,28.785,0,no,northwest,12129.61415,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Community Hospital,Cardiology,1,2.0
+29,female,26.03,0,no,northwest,3736.4647,Depression,F32.9,Flu Shot,90686,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+36,male,28.88,3,no,northeast,6748.5912,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+33,male,42.46,1,no,southeast,11326.71487,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Academic Medical Center,Primary Care,1,2.0
+58,male,38.0,0,no,southwest,11365.952,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Urgent Care,Primary Care,2,1.0
+44,female,38.95,0,yes,northwest,42983.4585,Cancer (Breast),C50.919,Appendectomy,44950,Chemotherapy,Community Hospital,Oncology,4,3.0
+53,male,36.1,1,no,southwest,10085.846,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,2,1.0
+24,male,29.3,0,no,southwest,1977.815,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+29,female,35.53,0,no,southeast,3366.6697,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+40,male,22.705,2,no,northeast,7173.35995,Healthy,Z00.00,Office Visit,99213,Multivitamins,Urgent Care,Primary Care,0,1.0
+51,male,39.7,1,no,southwest,9391.346,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,2,1.0
+64,male,38.19,0,no,northeast,14410.9321,Hypertension,I10,Colonoscopy,45378,Diuretics,Urgent Care,Primary Care,2,2.0
+19,female,24.51,1,no,northwest,2709.1119,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,0,1.0
+35,female,38.095,2,no,northeast,24915.04626,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Community Hospital,Pulmonology,2,2.0
+39,male,26.41,0,yes,northeast,20149.3229,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,2,3.0
+56,male,33.66,4,no,southeast,12949.1554,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Urgent Care,Orthopedics,2,1.0
+33,male,42.4,5,no,southwest,6666.243,Hypertension,I10,Flu Shot,90686,Diuretics,Specialty Clinic,Primary Care,1,1.0
+42,male,28.31,3,yes,northwest,32787.45859,Heart Failure,I50.9,Physical Therapy,97110,Beta-blockers,Specialty Clinic,Cardiology,3,2.0
+61,male,33.915,0,no,northeast,13143.86485,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Academic Medical Center,Primary Care,2,1.0
+23,female,34.96,3,no,northwest,4466.6214,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+43,male,35.31,2,no,southeast,18806.14547,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Specialty Clinic,Pulmonology,2,2.0
+48,male,30.78,3,no,northeast,10141.1362,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Urgent Care,Cardiology,2,1.0
+39,male,26.22,1,no,northwest,6123.5688,Asthma,J45.909,Office Visit,99213,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+40,female,23.37,3,no,northeast,8252.2843,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+18,male,28.5,0,no,northeast,1712.227,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+58,female,32.965,0,no,northeast,12430.95335,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Academic Medical Center,Cardiology,2,1.0
+49,female,42.68,2,no,southeast,9800.8882,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+53,female,39.6,1,no,southeast,10579.711,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Community Hospital,Primary Care,2,1.0
+48,female,31.13,0,no,southeast,8280.6227,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,2,1.0
+45,female,36.3,2,no,southeast,8527.532,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+59,female,35.2,0,no,southeast,12244.531,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Urgent Care,Cardiology,2,2.0
+52,female,25.3,2,yes,southeast,24667.419,Depression,F32.9,Physical Therapy,97110,SSRIs,Specialty Clinic,Psychiatry,3,2.0
+26,female,42.4,1,no,southwest,3410.324,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+27,male,33.155,2,no,northwest,4058.71245,Hypertension,I10,EKG,93000,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+48,female,35.91,1,no,northeast,26392.26029,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,3,3.0
+57,female,28.785,4,no,northeast,14394.39815,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+37,male,46.53,3,no,southeast,6435.6237,Hypertension,I10,Flu Shot,90686,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+57,female,23.98,1,no,southeast,22192.43711,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Specialty Clinic,Endocrinology,2,1.0
+32,female,31.54,1,no,northeast,5148.5526,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+18,male,33.66,0,no,southeast,1136.3994,Hypertension,I10,EKG,93000,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+64,female,22.99,0,yes,southeast,27037.9141,Diabetes,E11.9,Physical Therapy,97110,Insulin,Specialty Clinic,Endocrinology,3,1.0
+43,male,38.06,2,yes,southeast,42560.4304,Cancer (Prostate),C61,Appendectomy,44950,Radiation,Urgent Care,Oncology,4,3.0
+49,male,28.7,1,no,southwest,8703.456,Depression,F32.9,Flu Shot,90686,SSRIs,Urgent Care,Psychiatry,1,1.0
+40,female,32.775,2,yes,northwest,40003.33225,Cancer (Prostate),C61,MRI Brain,70551,Radiation,Community Hospital,Oncology,3,4.0
+62,male,32.015,0,yes,northeast,45710.20785,Cancer (Prostate),C61,MRI Brain,70551,Radiation,Community Hospital,Oncology,4,5.0
+40,female,29.81,1,no,southeast,6500.2359,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+30,male,31.57,3,no,southeast,4837.5823,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Urgent Care,Primary Care,1,1.0
+29,female,31.16,0,no,northeast,3943.5954,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+36,male,29.7,0,no,southeast,4399.731,Asthma,J45.909,EKG,93000,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+41,female,31.02,0,no,southeast,6185.3208,Hypertension,I10,Flu Shot,90686,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+44,female,43.89,2,yes,southeast,46200.9851,Heart Failure,I50.9,Appendectomy,44950,Beta-blockers,Academic Medical Center,Cardiology,4,3.0
+45,male,21.375,0,no,northwest,7222.78625,Depression,F32.9,Flu Shot,90686,SNRIs,Specialty Clinic,Psychiatry,1,1.0
+55,female,40.81,3,no,southeast,12485.8009,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Community Hospital,Primary Care,2,2.0
+60,male,31.35,3,yes,northwest,46130.5265,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+56,male,36.1,3,no,southwest,12363.547,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Urgent Care,Primary Care,2,1.0
+49,female,23.18,2,no,northwest,10156.7832,Asthma,J45.909,Physical Therapy,97110,Inhaled Steroids,Urgent Care,Pulmonology,1,1.0
+21,female,17.4,1,no,southwest,2585.269,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+19,male,20.3,0,no,southwest,1242.26,Depression,F32.9,Office Visit,99213,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+39,male,35.3,2,yes,southwest,40103.89,Cancer (Prostate),C61,Appendectomy,44950,Radiation,Specialty Clinic,Oncology,3,3.0
+53,male,24.32,0,no,northwest,9863.4718,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+33,female,18.5,1,no,southwest,4766.022,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+53,male,26.41,2,no,northeast,11244.3769,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,1,1.0
+42,male,26.125,2,no,northeast,7729.64575,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,1,1.0
+40,male,41.69,0,no,southeast,5438.7491,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,1,1.0
+47,female,24.1,1,no,southwest,26236.57997,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Community Hospital,Endocrinology,2,1.0
+27,male,31.13,1,yes,southeast,34806.4677,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Academic Medical Center,Oncology,3,2.0
+21,male,27.36,0,no,northeast,2104.1134,Healthy,Z00.00,Blood Test (CBC),85025,,Community Hospital,Primary Care,0,1.0
+47,male,36.2,1,no,southwest,8068.185,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Academic Medical Center,Cardiology,2,1.0
+20,male,32.395,1,no,northwest,2362.22905,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Specialty Clinic,Primary Care,1,1.0
+24,male,23.655,0,no,northwest,2352.96845,Healthy,Z00.00,EKG,93000,,Academic Medical Center,Primary Care,0,1.0
+27,female,34.8,1,no,southwest,3577.999,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Specialty Clinic,Primary Care,1,1.0
+26,female,40.185,0,no,northwest,3201.24515,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,1,1.0
+53,female,32.3,2,no,northeast,29186.48236,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Community Hospital,Pulmonology,3,1.0
+41,male,35.75,1,yes,southeast,40273.6455,Cancer (Prostate),C61,Appendectomy,44950,Radiation,Community Hospital,Oncology,4,3.0
+56,male,33.725,0,no,northwest,10976.24575,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,2,1.0
+23,female,39.27,2,no,southeast,3500.6123,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Academic Medical Center,Cardiology,1,1.0
+21,female,34.87,0,no,southeast,2020.5523,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Community Hospital,Cardiology,1,1.0
+50,female,44.745,0,no,northeast,9541.69555,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+53,male,41.47,0,no,southeast,9504.3103,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Urgent Care,Cardiology,2,1.0
+34,female,26.41,1,no,northwest,5385.3379,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+47,female,29.545,1,no,northwest,8930.93455,Healthy,Z00.00,EKG,93000,,Academic Medical Center,Primary Care,1,1.0
+33,female,32.9,2,no,southwest,5375.038,Hypertension,I10,Flu Shot,90686,Diuretics,Urgent Care,Primary Care,1,1.0
+51,female,38.06,0,yes,southeast,44400.4064,Cancer (Breast),C50.919,Knee Replacement,27447,Chemotherapy,Community Hospital,Oncology,4,5.0
+49,male,28.69,3,no,northwest,10264.4421,Healthy,Z00.00,Chest X-Ray,71045,,Community Hospital,Primary Care,1,2.0
+31,female,30.495,3,no,northeast,6113.23105,Hyperlipidemia,E78.5,EKG,93000,Statins,Community Hospital,Cardiology,1,1.0
+36,female,27.74,0,no,northeast,5469.0066,Depression,F32.9,EKG,93000,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+18,male,35.2,1,no,southeast,1727.54,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,1,1.0
+50,female,23.54,2,no,southeast,10107.2206,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+43,female,30.685,2,no,northwest,8310.83915,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Community Hospital,Primary Care,2,1.0
+20,male,40.47,0,no,northeast,1984.4533,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Urgent Care,Orthopedics,1,1.0
+24,female,22.6,0,no,southwest,2457.502,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Community Hospital,Primary Care,0,1.0
+60,male,28.9,0,no,southwest,12146.971,Hypertension,I10,Colonoscopy,45378,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+49,female,22.61,1,no,northwest,9566.9909,Depression,F32.9,EKG,93000,SSRIs,Urgent Care,Psychiatry,1,1.0
+60,male,24.32,1,no,northwest,13112.6048,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,1,1.0
+51,female,36.67,2,no,northwest,10848.1343,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Specialty Clinic,Cardiology,2,2.0
+58,female,33.44,0,no,northwest,12231.6136,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Community Hospital,Cardiology,2,2.0
+51,female,40.66,0,no,northeast,9875.6804,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,2,1.0
+53,male,36.6,3,no,southwest,11264.541,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Community Hospital,Cardiology,2,1.0
+62,male,37.4,0,no,southwest,12979.358,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+19,male,35.4,0,no,southwest,1263.249,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+50,female,27.075,1,no,northeast,10106.13425,Healthy,Z00.00,Chest X-Ray,71045,,Community Hospital,Primary Care,1,1.0
+30,female,39.05,3,yes,southeast,40932.4295,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Urgent Care,Oncology,3,4.0
+41,male,28.405,1,no,northwest,6664.68595,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,1,1.0
+29,female,21.755,1,yes,northeast,16657.71745,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Academic Medical Center,Endocrinology,1,2.0
+18,female,40.28,0,no,northeast,2217.6012,Hypertension,I10,Office Visit,99213,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+41,female,36.08,1,no,southeast,6781.3542,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Specialty Clinic,Cardiology,2,1.0
+35,male,24.42,3,yes,southeast,19361.9988,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Academic Medical Center,Pulmonology,1,1.0
+53,male,21.4,1,no,southwest,10065.413,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,1,1.0
+24,female,30.1,3,no,southwest,4234.927,Hypertension,I10,Office Visit,99213,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+48,female,27.265,1,no,northeast,9447.25035,Asthma,J45.909,Office Visit,99213,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+59,female,32.1,3,no,southwest,14007.222,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Academic Medical Center,Cardiology,2,1.0
+49,female,34.77,1,no,northwest,9583.8933,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+37,female,38.39,0,yes,southeast,40419.0191,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Community Hospital,Oncology,3,3.0
+26,male,23.7,2,no,southwest,3484.331,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,0,1.0
+23,male,31.73,3,yes,northeast,36189.1017,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Urgent Care,Cardiology,3,4.0
+29,male,35.5,2,yes,southwest,44585.45587,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Academic Medical Center,Oncology,3,3.0
+45,male,24.035,2,no,northeast,8604.48365,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+27,male,29.15,0,yes,southeast,18246.4955,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Urgent Care,Endocrinology,1,2.0
+53,male,34.105,0,yes,northeast,43254.41795,Heart Failure,I50.9,MRI Brain,70551,Diuretics,Community Hospital,Cardiology,4,3.0
+31,female,26.62,0,no,southeast,3757.8448,Healthy,Z00.00,Blood Test (CBC),85025,,Urgent Care,Primary Care,0,1.0
+50,male,26.41,0,no,northwest,8827.2099,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Specialty Clinic,Pulmonology,1,1.0
+50,female,30.115,1,no,northwest,9910.35985,Hyperlipidemia,E78.5,EKG,93000,Statins,Specialty Clinic,Cardiology,2,1.0
+34,male,27.0,2,no,southwest,11737.84884,Asthma,J45.909,Chest X-Ray,71045,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+19,male,21.755,0,no,northwest,1627.28245,Healthy,Z00.00,EKG,93000,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+47,female,36.0,1,no,southwest,8556.907,Hypertension,I10,EKG,93000,Diuretics,Academic Medical Center,Primary Care,2,1.0
+28,male,30.875,0,no,northwest,3062.50825,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Urgent Care,Orthopedics,1,1.0
+37,female,26.4,0,yes,southeast,19539.243,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+21,male,28.975,0,no,northwest,1906.35825,Depression,F32.9,Flu Shot,90686,SNRIs,Community Hospital,Psychiatry,0,1.0
+64,male,37.905,0,no,northwest,14210.53595,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Academic Medical Center,Cardiology,2,2.0
+58,female,22.77,0,no,southeast,11833.7823,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+24,male,33.63,4,no,northeast,17128.42608,Diabetes,E11.9,Colonoscopy,45378,Insulin,Community Hospital,Endocrinology,1,1.0
+31,male,27.645,2,no,northeast,5031.26955,Healthy,Z00.00,Flu Shot,90686,,Specialty Clinic,Primary Care,0,1.0
+39,female,22.8,3,no,northeast,7985.815,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+47,female,27.83,0,yes,southeast,23065.4207,Diabetes,E11.9,Colonoscopy,45378,Metformin,Specialty Clinic,Endocrinology,3,3.0
+30,male,37.43,3,no,northeast,5428.7277,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Academic Medical Center,Cardiology,1,1.0
+18,male,38.17,0,yes,southeast,36307.7983,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Specialty Clinic,Cardiology,3,2.0
+22,female,34.58,2,no,northeast,3925.7582,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Academic Medical Center,Cardiology,1,1.0
+23,male,35.2,1,no,southwest,2416.955,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,1,1.0
+33,male,27.1,1,yes,southwest,19040.876,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Specialty Clinic,Pulmonology,1,1.0
+27,male,26.03,0,no,northeast,3070.8087,Healthy,Z00.00,EKG,93000,Multivitamins,Community Hospital,Primary Care,0,1.0
+45,female,25.175,2,no,northeast,9095.06825,Depression,F32.9,Flu Shot,90686,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+57,female,31.825,0,no,northwest,11842.62375,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+47,male,32.3,1,no,southwest,8062.764,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Urgent Care,Cardiology,2,1.0
+42,female,29.0,1,no,southwest,7050.642,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+64,female,39.7,0,no,southwest,14319.031,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Urgent Care,Cardiology,2,1.0
+38,female,19.475,2,no,northwest,6933.24225,Depression,F32.9,Flu Shot,90686,SSRIs,Community Hospital,Psychiatry,0,1.0
+61,male,36.1,3,no,southwest,27941.28758,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Specialty Clinic,Endocrinology,3,3.0
+53,female,26.7,2,no,southwest,11150.78,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Academic Medical Center,Cardiology,1,1.0
+44,female,36.48,0,no,northeast,12797.20962,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Community Hospital,Orthopedics,2,2.0
+19,female,28.88,0,yes,northwest,17748.5062,Depression,F32.9,Colonoscopy,45378,SSRIs,Community Hospital,Psychiatry,1,1.0
+41,male,34.2,2,no,northwest,7261.741,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+51,male,33.33,3,no,southeast,10560.4917,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Urgent Care,Cardiology,2,1.0
+40,male,32.3,2,no,northwest,6986.697,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Academic Medical Center,Cardiology,1,1.0
+45,male,39.805,0,no,northeast,7448.40395,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,2,1.0
+35,male,34.32,3,no,southeast,5934.3798,Osteoarthritis,M19.90,EKG,93000,Analgesics,Community Hospital,Orthopedics,1,1.0
+53,male,28.88,0,no,northwest,9869.8102,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+30,male,24.4,3,yes,southwest,18259.216,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Community Hospital,Endocrinology,1,1.0
+18,male,41.14,0,no,southeast,1146.7966,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Urgent Care,Orthopedics,1,1.0
+51,male,35.97,1,no,southeast,9386.1613,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,2,1.0
+50,female,27.6,1,yes,southwest,24520.264,Depression,F32.9,Colonoscopy,45378,SSRIs,Community Hospital,Psychiatry,3,2.0
+31,female,29.26,1,no,southeast,4350.5144,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+35,female,27.7,3,no,southwest,6414.178,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+60,male,36.955,0,no,northeast,12741.16745,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Academic Medical Center,Cardiology,2,1.0
+21,male,36.86,0,no,northwest,1917.3184,Osteoarthritis,M19.90,EKG,93000,Analgesics,Urgent Care,Orthopedics,1,1.0
+29,male,22.515,3,no,northeast,5209.57885,Healthy,Z00.00,Flu Shot,90686,,Urgent Care,Primary Care,0,1.0
+62,female,29.92,0,no,southeast,13457.9608,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Urgent Care,Orthopedics,1,2.0
+39,female,41.8,0,no,southeast,5662.225,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,1,1.0
+19,male,27.6,0,no,southwest,1252.407,Healthy,Z00.00,Office Visit,99213,Multivitamins,Urgent Care,Primary Care,0,1.0
+22,female,23.18,0,no,northeast,2731.9122,Healthy,Z00.00,Office Visit,99213,Multivitamins,Urgent Care,Primary Care,0,1.0
+53,male,20.9,0,yes,southeast,21195.818,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Academic Medical Center,Pulmonology,3,3.0
+39,female,31.92,2,no,northwest,7209.4918,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Community Hospital,Orthopedics,1,1.0
+27,male,28.5,0,yes,northwest,18310.742,Depression,F32.9,Physical Therapy,97110,SNRIs,Urgent Care,Psychiatry,1,2.0
+30,male,44.22,2,no,southeast,4266.1658,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,1,1.0
+30,female,22.895,1,no,northeast,4719.52405,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+58,female,33.1,0,no,southwest,11848.141,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Community Hospital,Cardiology,2,1.0
+33,male,24.795,0,yes,northeast,17904.52705,Diabetes,E11.9,Physical Therapy,97110,Metformin,Specialty Clinic,Endocrinology,1,1.0
+42,female,26.18,1,no,southeast,7046.7222,Asthma,J45.909,EKG,93000,Inhaled Steroids,Specialty Clinic,Pulmonology,1,1.0
+64,female,35.97,0,no,southeast,14313.8463,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Specialty Clinic,Cardiology,2,1.0
+21,male,22.3,1,no,southwest,2103.08,Depression,F32.9,Office Visit,99213,SNRIs,Urgent Care,Psychiatry,0,1.0
+18,female,42.24,0,yes,southeast,38792.6856,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Community Hospital,Oncology,3,3.0
+23,male,26.51,0,no,southeast,1815.8759,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+45,female,35.815,0,no,northwest,7731.85785,Hypertension,I10,Office Visit,99213,Beta-blockers,Urgent Care,Primary Care,2,1.0
+40,female,41.42,1,no,northwest,28476.73499,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Academic Medical Center,Endocrinology,2,1.0
+19,female,36.575,0,no,northwest,2136.88225,Hyperlipidemia,E78.5,EKG,93000,Statins,Community Hospital,Cardiology,1,1.0
+18,male,30.14,0,no,southeast,1131.5066,Hypertension,I10,Flu Shot,90686,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+25,male,25.84,1,no,northeast,3309.7926,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+46,female,30.8,3,no,southwest,9414.92,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Community Hospital,Cardiology,2,1.0
+33,female,42.94,3,no,northwest,6360.9936,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Community Hospital,Cardiology,1,1.0
+54,male,21.01,2,no,southeast,11013.7119,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Community Hospital,Orthopedics,1,2.0
+28,male,22.515,2,no,northeast,4428.88785,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+36,male,34.43,2,no,southeast,5584.3057,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+20,female,31.46,0,no,southeast,1877.9294,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Urgent Care,Cardiology,1,1.0
+24,female,24.225,0,no,northwest,2842.76075,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+23,male,37.1,3,no,southwest,3597.596,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+47,female,26.125,1,yes,northeast,23401.30575,Diabetes,E11.9,Physical Therapy,97110,Insulin,Community Hospital,Endocrinology,3,3.0
+33,female,35.53,0,yes,northwest,55135.40209,Cancer (Breast),C50.919,MRI Brain,70551,Chemotherapy,Academic Medical Center,Oncology,3,5.0
+45,male,33.7,1,no,southwest,7445.918,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,2,1.0
+26,male,17.67,0,no,northwest,2680.9493,Depression,F32.9,Office Visit,99213,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+18,female,31.13,0,no,southeast,1621.8827,Hypertension,I10,Office Visit,99213,Diuretics,Academic Medical Center,Primary Care,1,1.0
+44,female,29.81,2,no,southeast,8219.2039,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+60,male,24.32,0,no,northwest,12523.6048,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+64,female,31.825,2,no,northeast,16069.08475,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Urgent Care,Pulmonology,2,2.0
+56,male,31.79,2,yes,southeast,43813.8661,Heart Failure,I50.9,MRI Brain,70551,Beta-blockers,Specialty Clinic,Cardiology,4,3.0
+36,male,28.025,1,yes,northeast,20773.62775,Depression,F32.9,Physical Therapy,97110,SSRIs,Urgent Care,Psychiatry,2,1.0
+41,male,30.78,3,yes,northeast,39597.4072,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Community Hospital,Oncology,4,3.0
+39,male,21.85,1,no,northwest,6117.4945,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+63,male,33.1,0,no,southwest,13393.756,Hypertension,I10,Colonoscopy,45378,Diuretics,Specialty Clinic,Primary Care,2,1.0
+36,female,25.84,0,no,northwest,5266.3656,Depression,F32.9,Flu Shot,90686,SNRIs,Community Hospital,Psychiatry,0,1.0
+28,female,23.845,2,no,northwest,4719.73655,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+58,male,34.39,0,no,northwest,11743.9341,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Academic Medical Center,Primary Care,2,1.0
+36,male,33.82,1,no,northwest,5377.4578,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Urgent Care,Orthopedics,1,1.0
+42,male,35.97,2,no,southeast,7160.3303,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Community Hospital,Cardiology,2,1.0
+36,male,31.5,0,no,southwest,4402.233,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Specialty Clinic,Cardiology,1,1.0
+56,female,28.31,0,no,northeast,11657.7189,Hypertension,I10,Colonoscopy,45378,ACE Inhibitors,Academic Medical Center,Primary Care,1,1.0
+35,female,23.465,2,no,northeast,6402.29135,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+59,female,31.35,0,no,northwest,12622.1795,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,2,1.0
+21,male,31.1,0,no,southwest,1526.312,Hypertension,I10,Office Visit,99213,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+59,male,24.7,0,no,northeast,12323.936,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Specialty Clinic,Cardiology,1,2.0
+23,female,32.78,2,yes,southeast,36021.0112,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Academic Medical Center,Oncology,3,2.0
+57,female,29.81,0,yes,southeast,27533.9129,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Specialty Clinic,Endocrinology,3,3.0
+53,male,30.495,0,no,northeast,10072.05505,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+60,female,32.45,0,yes,southeast,45008.9555,Heart Failure,I50.9,Knee Replacement,27447,Digoxin,Community Hospital,Cardiology,4,4.0
+51,female,34.2,1,no,southwest,9872.701,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Specialty Clinic,Cardiology,2,1.0
+23,male,50.38,1,no,southeast,2438.0552,Hypertension,I10,EKG,93000,Diuretics,Urgent Care,Primary Care,1,1.0
+27,female,24.1,0,no,southwest,2974.126,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+55,male,32.775,0,no,northwest,10601.63225,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+37,female,30.78,0,yes,northeast,37270.1512,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Specialty Clinic,Cardiology,3,2.0
+61,male,32.3,2,no,northwest,14119.62,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Academic Medical Center,Orthopedics,2,2.0
+46,female,35.53,0,yes,northeast,42111.6647,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Specialty Clinic,Oncology,4,3.0
+53,female,23.75,2,no,northeast,11729.6795,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,1,1.0
+49,female,23.845,3,yes,northeast,24106.91255,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,3,2.0
+20,female,29.6,0,no,southwest,1875.344,Healthy,Z00.00,Office Visit,99213,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+48,female,33.11,0,yes,southeast,40974.1649,Cancer (Prostate),C61,Knee Replacement,27447,Radiation,Specialty Clinic,Oncology,4,4.0
+25,male,24.13,0,yes,northwest,15817.9857,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Academic Medical Center,Endocrinology,1,1.0
+25,female,32.23,1,no,southeast,18218.16139,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+57,male,28.1,0,no,southwest,10965.446,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Community Hospital,Orthopedics,1,2.0
+37,female,47.6,2,yes,southwest,46113.511,Heart Failure,I50.9,Appendectomy,44950,Diuretics,Urgent Care,Cardiology,3,3.0
+38,female,28.0,3,no,southwest,7151.092,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+55,female,33.535,2,no,northwest,12269.68865,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+36,female,19.855,0,no,northeast,5458.04645,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Urgent Care,Psychiatry,0,1.0
+51,male,25.4,0,no,southwest,8782.469,Osteoarthritis,M19.90,EKG,93000,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+40,male,29.9,2,no,southwest,6600.361,Healthy,Z00.00,Flu Shot,90686,,Specialty Clinic,Primary Care,0,1.0
+18,male,37.29,0,no,southeast,1141.4451,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Academic Medical Center,Cardiology,1,1.0
+57,male,43.7,1,no,southwest,11576.13,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Urgent Care,Primary Care,2,1.0
+61,male,23.655,0,no,northeast,13129.60345,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Specialty Clinic,Cardiology,1,1.0
+25,female,24.3,3,no,southwest,4391.652,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+50,male,36.2,0,no,southwest,8457.818,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+26,female,29.48,1,no,southeast,3392.3652,Healthy,Z00.00,Blood Test (CBC),85025,,Academic Medical Center,Primary Care,0,1.0
+42,male,24.86,0,no,southeast,5966.8874,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,1,1.0
+43,male,30.1,1,no,southwest,6849.026,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+44,male,21.85,3,no,northeast,8891.1395,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+23,female,28.12,0,no,northwest,2690.1138,Depression,F32.9,EKG,93000,SNRIs,Community Hospital,Psychiatry,0,1.0
+49,female,27.1,1,no,southwest,26140.3603,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Urgent Care,Endocrinology,2,3.0
+33,male,33.44,5,no,southeast,6653.7886,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,1,1.0
+41,male,28.8,1,no,southwest,6282.235,Healthy,Z00.00,EKG,93000,Multivitamins,Specialty Clinic,Primary Care,1,1.0
+37,female,29.5,2,no,southwest,6311.952,Depression,F32.9,EKG,93000,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+22,male,34.8,3,no,southwest,3443.064,Hypertension,I10,Office Visit,99213,Beta-blockers,Community Hospital,Primary Care,1,1.0
+23,male,27.36,1,no,northwest,2789.0574,Depression,F32.9,Office Visit,99213,SSRIs,Urgent Care,Psychiatry,0,1.0
+21,female,22.135,0,no,northeast,2585.85065,Asthma,J45.909,EKG,93000,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+51,female,37.05,3,yes,northeast,46255.1125,Cancer (Prostate),C61,Knee Replacement,27447,Hormone Therapy,Urgent Care,Oncology,4,4.0
+25,male,26.695,4,no,northwest,4877.98105,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Community Hospital,Primary Care,0,1.0
+32,male,28.93,1,yes,southeast,19719.6947,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+57,male,28.975,0,yes,northeast,27218.43725,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Academic Medical Center,Pulmonology,3,1.0
+36,female,30.02,0,no,northwest,5272.1758,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+22,male,39.5,0,no,southwest,1682.597,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,1,1.0
+57,male,33.63,1,no,northwest,11945.1327,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Community Hospital,Cardiology,2,1.0
+64,female,26.885,0,yes,northwest,29330.98315,Depression,F32.9,Physical Therapy,97110,SSRIs,Specialty Clinic,Psychiatry,3,1.0
+36,female,29.04,4,no,southeast,7243.8136,Asthma,J45.909,EKG,93000,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+54,male,24.035,0,no,northeast,10422.91665,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,1,1.0
+47,male,38.94,2,yes,southeast,44202.6536,Heart Failure,I50.9,Knee Replacement,27447,Beta-blockers,Community Hospital,Cardiology,4,4.0
+62,male,32.11,0,no,northeast,13555.0049,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Specialty Clinic,Orthopedics,2,2.0
+61,female,44.0,0,no,southwest,13063.883,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,2,2.0
+43,female,20.045,2,yes,northeast,19798.05455,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Academic Medical Center,Endocrinology,2,2.0
+19,male,25.555,1,no,northwest,2221.56445,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Academic Medical Center,Primary Care,0,1.0
+18,female,40.26,0,no,southeast,1634.5734,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Urgent Care,Primary Care,1,1.0
+19,female,22.515,0,no,northwest,2117.33885,Asthma,J45.909,EKG,93000,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+49,male,22.515,0,no,northeast,8688.85885,Depression,F32.9,Office Visit,99213,SSRIs,Urgent Care,Psychiatry,1,1.0
+60,male,40.92,0,yes,southeast,48673.5588,Cancer (Breast),C50.919,MRI Brain,70551,Chemotherapy,Academic Medical Center,Oncology,4,5.0
+26,male,27.265,3,no,northeast,4661.28635,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+49,male,36.85,0,no,southeast,8125.7845,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Urgent Care,Orthopedics,2,1.0
+60,female,35.1,0,no,southwest,12644.589,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+26,female,29.355,2,no,northeast,4564.19145,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+27,male,32.585,3,no,northeast,4846.92015,Hypertension,I10,Office Visit,99213,Diuretics,Academic Medical Center,Primary Care,1,1.0
+44,female,32.34,1,no,southeast,7633.7206,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+63,male,39.8,3,no,southwest,15170.069,Depression,F32.9,Physical Therapy,97110,SNRIs,Academic Medical Center,Psychiatry,2,2.0
+32,female,24.6,0,yes,southwest,17496.306,Depression,F32.9,Colonoscopy,45378,SSRIs,Specialty Clinic,Psychiatry,1,2.0
+22,male,28.31,1,no,northwest,2639.0429,Asthma,J45.909,Office Visit,99213,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+18,male,31.73,0,yes,northeast,33732.6867,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Community Hospital,Oncology,3,3.0
+59,female,26.695,3,no,northwest,14382.70905,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Specialty Clinic,Cardiology,1,1.0
+44,female,27.5,1,no,southwest,7626.993,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+33,male,24.605,2,no,northwest,5257.50795,Healthy,Z00.00,Office Visit,99213,,Academic Medical Center,Primary Care,0,1.0
+24,female,33.99,0,no,southeast,2473.3341,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,1,1.0
+43,female,26.885,0,yes,northwest,21774.32215,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Specialty Clinic,Endocrinology,3,2.0
+45,male,22.895,0,yes,northeast,35069.37452,Heart Failure,I50.9,Colonoscopy,45378,Diuretics,Community Hospital,Cardiology,3,4.0
+61,female,28.2,0,no,southwest,13041.921,Hypertension,I10,Colonoscopy,45378,Diuretics,Specialty Clinic,Primary Care,1,2.0
+35,female,34.21,1,no,southeast,5245.2269,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+62,female,25.0,0,no,southwest,13451.122,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+62,female,33.2,0,no,southwest,13462.52,Hypertension,I10,Physical Therapy,97110,Diuretics,Specialty Clinic,Primary Care,2,2.0
+38,male,31.0,1,no,southwest,5488.262,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Community Hospital,Orthopedics,1,1.0
+34,male,35.815,0,no,northwest,4320.41085,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+43,male,23.2,0,no,southwest,6250.435,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,1,1.0
+50,male,32.11,2,no,northeast,25333.33284,Depression,F32.9,Chest X-Ray,71045,SSRIs,Academic Medical Center,Psychiatry,3,1.0
+19,female,23.4,2,no,southwest,2913.569,Depression,F32.9,Office Visit,99213,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+57,female,20.1,1,no,southwest,12032.326,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+62,female,39.16,0,no,southeast,13470.8044,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Urgent Care,Orthopedics,2,1.0
+41,male,34.21,1,no,southeast,6289.7549,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Urgent Care,Primary Care,2,1.0
+26,male,46.53,1,no,southeast,2927.0647,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+39,female,32.5,1,no,southwest,6238.298,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,1,1.0
+46,male,25.8,5,no,southwest,10096.97,Asthma,J45.909,Colonoscopy,45378,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+45,female,35.3,0,no,southwest,7348.142,Hypertension,I10,Flu Shot,90686,Beta-blockers,Urgent Care,Primary Care,2,1.0
+32,male,37.18,2,no,southeast,4673.3922,Osteoarthritis,M19.90,EKG,93000,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+59,female,27.5,0,no,southwest,12233.828,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Academic Medical Center,Cardiology,1,1.0
+44,male,29.735,2,no,northeast,32108.66282,Heart Failure,I50.9,Physical Therapy,97110,Beta-blockers,Urgent Care,Cardiology,2,2.0
+39,female,24.225,5,no,northwest,8965.79575,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+18,male,26.18,2,no,southeast,2304.0022,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+53,male,29.48,0,no,southeast,9487.6442,Hypertension,I10,Office Visit,99213,Diuretics,Urgent Care,Primary Care,1,1.0
+18,male,23.21,0,no,southeast,1121.8739,Depression,F32.9,Flu Shot,90686,SSRIs,Urgent Care,Psychiatry,0,1.0
+50,female,46.09,1,no,southeast,9549.5651,Hypertension,I10,EKG,93000,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+18,female,40.185,0,no,northeast,2217.46915,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,1,1.0
+19,male,22.61,0,no,northwest,1628.4709,Healthy,Z00.00,Blood Test (CBC),85025,,Community Hospital,Primary Care,0,1.0
+62,male,39.93,0,no,southeast,12982.8747,Hypertension,I10,Colonoscopy,45378,Diuretics,Community Hospital,Primary Care,2,2.0
+56,female,35.8,1,no,southwest,11674.13,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Academic Medical Center,Orthopedics,2,1.0
+42,male,35.8,2,no,southwest,7160.094,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Urgent Care,Cardiology,2,1.0
+37,male,34.2,1,yes,northeast,39047.285,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Urgent Care,Oncology,3,3.0
+42,male,31.255,0,no,northwest,6358.77645,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Academic Medical Center,Cardiology,2,1.0
+25,male,29.7,3,yes,southwest,19933.458,COPD,J44.9,Colonoscopy,45378,Oxygen Therapy,Urgent Care,Pulmonology,1,2.0
+57,male,18.335,0,no,northeast,11534.87265,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,1,2.0
+51,male,42.9,2,yes,southeast,47462.894,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Urgent Care,Oncology,4,4.0
+30,female,28.405,1,no,northwest,4527.18295,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Urgent Care,Primary Care,0,1.0
+44,male,30.2,2,yes,southwest,38998.546,Cancer (Prostate),C61,Physical Therapy,97110,Hormone Therapy,Community Hospital,Oncology,4,3.0
+34,male,27.835,1,yes,northwest,20009.63365,Diabetes,E11.9,Colonoscopy,45378,Insulin,Urgent Care,Endocrinology,2,1.0
+31,male,39.49,1,no,southeast,3875.7341,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+54,male,30.8,1,yes,southeast,41999.52,Heart Failure,I50.9,Knee Replacement,27447,Digoxin,Community Hospital,Cardiology,4,4.0
+24,male,26.79,1,no,northwest,12609.88702,Asthma,J45.909,Physical Therapy,97110,Bronchodilators,Specialty Clinic,Pulmonology,0,2.0
+43,male,34.96,1,yes,northeast,41034.2214,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Community Hospital,Oncology,4,5.0
+48,male,36.67,1,no,northwest,28468.91901,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Academic Medical Center,Pulmonology,3,1.0
+19,female,39.615,1,no,northwest,2730.10785,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+29,female,25.9,0,no,southwest,3353.284,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,0,1.0
+63,female,35.2,1,no,southeast,14474.675,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Urgent Care,Orthopedics,2,1.0
+46,male,24.795,3,no,northeast,9500.57305,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Specialty Clinic,Primary Care,1,1.0
+52,male,36.765,2,no,northwest,26467.09737,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Community Hospital,Endocrinology,3,3.0
+35,male,27.1,1,no,southwest,4746.344,Healthy,Z00.00,EKG,93000,,Urgent Care,Primary Care,0,1.0
+51,male,24.795,2,yes,northwest,23967.38305,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,3,2.0
+44,male,25.365,1,no,northwest,7518.02535,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+21,male,25.745,2,no,northeast,3279.86855,Depression,F32.9,Flu Shot,90686,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+39,female,34.32,5,no,southeast,8596.8278,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Academic Medical Center,Cardiology,1,1.0
+50,female,28.16,3,no,southeast,10702.6424,Depression,F32.9,Colonoscopy,45378,SSRIs,Specialty Clinic,Psychiatry,1,2.0
+34,female,23.56,0,no,northeast,4992.3764,Asthma,J45.909,EKG,93000,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+22,female,20.235,0,no,northwest,2527.81865,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+19,female,40.5,0,no,southwest,1759.338,Hypertension,I10,EKG,93000,Beta-blockers,Community Hospital,Primary Care,1,1.0
+26,male,35.42,0,no,southeast,2322.6218,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+29,male,22.895,0,yes,northeast,16138.76205,Depression,F32.9,Physical Therapy,97110,SSRIs,Academic Medical Center,Psychiatry,1,2.0
+48,male,40.15,0,no,southeast,7804.1605,Hypertension,I10,Flu Shot,90686,Diuretics,Community Hospital,Primary Care,2,1.0
+26,male,29.15,1,no,southeast,2902.9065,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+45,female,39.995,3,no,northeast,9704.66805,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Specialty Clinic,Cardiology,2,1.0
+36,female,29.92,0,no,southeast,4889.0368,Asthma,J45.909,EKG,93000,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+54,male,25.46,1,no,northeast,25517.11363,Depression,F32.9,Physical Therapy,97110,SNRIs,Community Hospital,Psychiatry,2,2.0
+34,male,21.375,0,no,northeast,4500.33925,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,0,1.0
+31,male,25.9,3,yes,southwest,19199.944,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Community Hospital,Pulmonology,1,2.0
+27,female,30.59,1,no,northeast,16796.41194,Diabetes,E11.9,Physical Therapy,97110,Insulin,Specialty Clinic,Endocrinology,1,2.0
+20,male,30.115,5,no,northeast,4915.05985,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+44,female,25.8,1,no,southwest,7624.63,Depression,F32.9,Office Visit,99213,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+43,male,30.115,3,no,northwest,8410.04685,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+45,female,27.645,1,no,northwest,28340.18885,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Urgent Care,Pulmonology,2,1.0
+34,male,34.675,0,no,northeast,4518.82625,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,1,1.0
+24,female,20.52,0,yes,northeast,14571.8908,Hypertension,I10,Physical Therapy,97110,Diuretics,Urgent Care,Primary Care,1,2.0
+26,female,19.8,1,no,southwest,3378.91,Depression,F32.9,Office Visit,99213,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+38,female,27.835,2,no,northeast,7144.86265,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Community Hospital,Primary Care,0,1.0
+50,female,31.6,2,no,southwest,10118.424,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,2,2.0
+38,male,28.27,1,no,southeast,5484.4673,Healthy,Z00.00,EKG,93000,,Academic Medical Center,Primary Care,0,1.0
+27,female,20.045,3,yes,northwest,16420.49455,Diabetes,E11.9,Chest X-Ray,71045,Metformin,Urgent Care,Endocrinology,1,2.0
+39,female,23.275,3,no,northeast,7986.47525,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+39,female,34.1,3,no,southwest,7418.522,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Urgent Care,Orthopedics,1,1.0
+63,female,36.85,0,no,southeast,13887.9685,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Urgent Care,Orthopedics,2,1.0
+33,female,36.29,3,no,northeast,6551.7501,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+36,female,26.885,0,no,northwest,5267.81815,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,0,1.0
+30,male,22.99,2,yes,northwest,17361.7661,Diabetes,E11.9,Physical Therapy,97110,Insulin,Urgent Care,Endocrinology,1,1.0
+24,male,32.7,0,yes,southwest,34472.841,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,4.0
+24,male,25.8,0,no,southwest,1972.95,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Community Hospital,Pulmonology,0,1.0
+48,male,29.6,0,no,southwest,21232.18226,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Academic Medical Center,Pulmonology,2,2.0
+47,male,19.19,1,no,northeast,8627.5411,Healthy,Z00.00,EKG,93000,,Specialty Clinic,Primary Care,1,1.0
+29,male,31.73,2,no,northwest,4433.3877,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+28,male,29.26,2,no,northeast,4438.2634,Depression,F32.9,Office Visit,99213,SNRIs,Community Hospital,Psychiatry,0,1.0
+47,male,28.215,3,yes,northwest,24915.22085,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Urgent Care,Endocrinology,3,1.0
+25,male,24.985,2,no,northeast,23241.47453,Depression,F32.9,Colonoscopy,45378,SNRIs,Urgent Care,Psychiatry,1,2.0
+51,male,27.74,1,no,northeast,9957.7216,Hypertension,I10,EKG,93000,ACE Inhibitors,Community Hospital,Primary Care,1,1.0
+48,female,22.8,0,no,southwest,8269.044,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,1,1.0
+43,male,20.13,2,yes,southeast,18767.7377,Diabetes,E11.9,Colonoscopy,45378,Insulin,Community Hospital,Endocrinology,2,2.0
+61,female,33.33,4,no,southeast,36580.28216,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Academic Medical Center,Oncology,3,2.0
+48,male,32.3,1,no,northwest,8765.249,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+38,female,27.6,0,no,southwest,5383.536,Asthma,J45.909,EKG,93000,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+59,male,25.46,0,no,northwest,12124.9924,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+19,female,24.605,1,no,northwest,2709.24395,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+26,female,34.2,2,no,southwest,3987.926,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+54,female,35.815,3,no,northwest,12495.29085,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+21,female,32.68,2,no,northwest,26018.95052,Depression,F32.9,Colonoscopy,45378,SSRIs,Community Hospital,Psychiatry,2,2.0
+51,male,37.0,0,no,southwest,8798.593,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,2,1.0
+22,female,31.02,3,yes,southeast,35595.5898,Cancer (Prostate),C61,Colonoscopy,45378,Radiation,Community Hospital,Oncology,3,3.0
+47,male,36.08,1,yes,southeast,42211.1382,Cancer (Prostate),C61,MRI Brain,70551,Radiation,Urgent Care,Oncology,4,3.0
+18,male,23.32,1,no,southeast,1711.0268,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+47,female,45.32,1,no,southeast,8569.8618,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Urgent Care,Cardiology,2,1.0
+21,female,34.6,0,no,southwest,2020.177,Hypertension,I10,Blood Test (CBC),85025,Diuretics,Community Hospital,Primary Care,1,1.0
+19,male,26.03,1,yes,northwest,16450.8947,Depression,F32.9,Chest X-Ray,71045,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+23,male,18.715,0,no,northwest,21595.38229,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Community Hospital,Endocrinology,1,2.0
+54,male,31.6,0,no,southwest,9850.432,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+37,female,17.29,2,no,northeast,6877.9801,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+46,female,23.655,1,yes,northwest,21677.28345,Depression,F32.9,Physical Therapy,97110,SSRIs,Specialty Clinic,Psychiatry,3,1.0
+55,female,35.2,0,yes,southeast,44423.803,Heart Failure,I50.9,Knee Replacement,27447,Beta-blockers,Community Hospital,Cardiology,4,4.0
+30,female,27.93,0,no,northeast,4137.5227,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+18,male,21.565,0,yes,northeast,13747.87235,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Urgent Care,Pulmonology,1,1.0
+61,male,38.38,0,no,northwest,12950.0712,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,2,2.0
+54,female,23.0,3,no,southwest,12094.478,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,1,1.0
+22,male,37.07,2,yes,southeast,37484.4493,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Specialty Clinic,Oncology,3,2.0
+45,female,30.495,1,yes,northwest,39725.51805,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Specialty Clinic,Oncology,4,4.0
+22,male,28.88,0,no,northeast,2250.8352,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+19,male,27.265,2,no,northwest,22493.65964,Depression,F32.9,Physical Therapy,97110,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+35,female,28.025,0,yes,northwest,20234.85475,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Urgent Care,Endocrinology,2,2.0
+18,male,23.085,0,no,northeast,1704.70015,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+20,male,30.685,0,yes,northeast,33475.81715,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Specialty Clinic,Oncology,3,2.0
+28,female,25.8,0,no,southwest,3161.454,Healthy,Z00.00,Office Visit,99213,,Community Hospital,Primary Care,0,1.0
+55,male,35.245,1,no,northeast,11394.06555,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Community Hospital,Cardiology,2,1.0
+43,female,24.7,2,yes,northwest,21880.82,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Academic Medical Center,Pulmonology,3,2.0
+43,female,25.08,0,no,northeast,7325.0482,Depression,F32.9,Office Visit,99213,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+22,male,52.58,1,yes,southeast,44501.3982,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Community Hospital,Oncology,3,3.0
+25,female,22.515,1,no,northwest,3594.17085,Depression,F32.9,Flu Shot,90686,SNRIs,Community Hospital,Psychiatry,0,1.0
+49,male,30.9,0,yes,southwest,39727.614,Heart Failure,I50.9,Chest X-Ray,71045,Diuretics,Community Hospital,Cardiology,4,2.0
+44,female,36.955,1,no,northwest,8023.13545,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+64,male,26.41,0,no,northeast,14394.5579,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Specialty Clinic,Cardiology,1,2.0
+49,male,29.83,1,no,northeast,9288.0267,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,1,1.0
+47,male,29.8,3,yes,southwest,25309.489,Depression,F32.9,Chest X-Ray,71045,SNRIs,Urgent Care,Psychiatry,3,2.0
+27,female,21.47,0,no,northwest,3353.4703,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+55,male,27.645,0,no,northwest,10594.50155,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Community Hospital,Cardiology,1,1.0
+48,female,28.9,0,no,southwest,8277.523,Healthy,Z00.00,Office Visit,99213,,Urgent Care,Primary Care,1,1.0
+45,female,31.79,0,no,southeast,17929.30337,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Specialty Clinic,Pulmonology,2,1.0
+24,female,39.49,0,no,southeast,2480.9791,Hyperlipidemia,E78.5,Office Visit,99213,Fibrates,Urgent Care,Cardiology,1,1.0
+32,male,33.82,1,no,northwest,4462.7218,Hypertension,I10,Office Visit,99213,Diuretics,Urgent Care,Primary Care,1,1.0
+24,male,32.01,0,no,southeast,1981.5819,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+57,male,27.94,1,no,southeast,11554.2236,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+59,male,41.14,1,yes,southeast,48970.2476,Cancer (Prostate),C61,Knee Replacement,27447,Radiation,Community Hospital,Oncology,4,5.0
+36,male,28.595,3,no,northwest,6548.19505,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+29,female,25.6,4,no,southwest,5708.867,Healthy,Z00.00,Office Visit,99213,,Community Hospital,Primary Care,0,1.0
+42,female,25.3,1,no,southwest,7045.499,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Urgent Care,Primary Care,1,1.0
+48,male,37.29,2,no,southeast,8978.1851,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Urgent Care,Orthopedics,2,1.0
+39,male,42.655,0,no,northeast,5757.41345,Hypertension,I10,Office Visit,99213,Diuretics,Academic Medical Center,Primary Care,1,1.0
+63,male,21.66,1,no,northwest,14349.8544,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Community Hospital,Primary Care,1,2.0
+54,female,31.9,1,no,southeast,10928.849,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Community Hospital,Cardiology,2,1.0
+37,male,37.07,1,yes,southeast,39871.7043,Cancer (Breast),C50.919,Colonoscopy,45378,Hormone Therapy,Community Hospital,Oncology,3,3.0
+63,male,31.445,0,no,northeast,13974.45555,Hyperlipidemia,E78.5,Chest X-Ray,71045,Fibrates,Urgent Care,Cardiology,2,1.0
+21,male,31.255,0,no,northwest,1909.52745,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+54,female,28.88,2,no,northeast,12096.6512,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Academic Medical Center,Primary Care,1,2.0
+60,female,18.335,0,no,northeast,13204.28565,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Urgent Care,Cardiology,1,1.0
+32,female,29.59,1,no,southeast,4562.8421,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+47,female,32.0,1,no,southwest,8551.347,Hypertension,I10,Office Visit,99213,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+21,male,26.03,0,no,northeast,2102.2647,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+28,male,31.68,0,yes,southeast,34672.1472,Cancer (Prostate),C61,Chest X-Ray,71045,Hormone Therapy,Academic Medical Center,Oncology,3,4.0
+63,male,33.66,3,no,southeast,15161.5344,Depression,F32.9,Physical Therapy,97110,SSRIs,Urgent Care,Psychiatry,2,1.0
+18,male,21.78,2,no,southeast,11884.04858,Depression,F32.9,Chest X-Ray,71045,SSRIs,Urgent Care,Psychiatry,0,1.0
+32,male,27.835,1,no,northwest,4454.40265,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,0,1.0
+38,male,19.95,1,no,northwest,5855.9025,Asthma,J45.909,EKG,93000,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+32,male,31.5,1,no,southwest,4076.497,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Community Hospital,Orthopedics,1,1.0
+62,female,30.495,2,no,northwest,15019.76005,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Specialty Clinic,Endocrinology,2,2.0
+39,female,18.3,5,yes,southwest,19023.26,Depression,F32.9,Colonoscopy,45378,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+55,male,28.975,0,no,northeast,10796.35025,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Urgent Care,Primary Care,1,2.0
+57,male,31.54,0,no,northwest,11353.2276,Hypertension,I10,Colonoscopy,45378,Beta-blockers,Community Hospital,Primary Care,2,2.0
+52,male,47.74,1,no,southeast,9748.9106,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+56,male,22.1,0,no,southwest,10577.087,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Specialty Clinic,Cardiology,1,2.0
+47,male,36.19,0,yes,southeast,41676.0811,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Urgent Care,Oncology,4,5.0
+55,female,29.83,0,no,northeast,11286.5387,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Specialty Clinic,Primary Care,1,2.0
+23,male,32.7,3,no,southwest,3591.48,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Community Hospital,Cardiology,1,1.0
+22,female,30.4,0,yes,northwest,33907.548,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,4.0
+50,female,33.7,4,no,southwest,11299.343,Hyperlipidemia,E78.5,Chest X-Ray,71045,Statins,Academic Medical Center,Cardiology,2,2.0
+18,female,31.35,4,no,northeast,4561.1885,Hypertension,I10,Flu Shot,90686,Beta-blockers,Urgent Care,Primary Care,1,1.0
+51,female,34.96,2,yes,northeast,44641.1974,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Specialty Clinic,Oncology,4,5.0
+22,male,33.77,0,no,southeast,1674.6323,Hypertension,I10,Office Visit,99213,Diuretics,Urgent Care,Primary Care,1,1.0
+52,female,30.875,0,no,northeast,23045.56616,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Academic Medical Center,Endocrinology,3,3.0
+25,female,33.99,1,no,southeast,3227.1211,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Specialty Clinic,Orthopedics,1,1.0
+33,female,19.095,2,yes,northeast,16776.30405,Diabetes,E11.9,Physical Therapy,97110,Metformin,Urgent Care,Endocrinology,1,1.0
+53,male,28.6,3,no,southwest,11253.421,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Academic Medical Center,Orthopedics,1,2.0
+29,male,38.94,1,no,southeast,3471.4096,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Community Hospital,Orthopedics,1,1.0
+58,male,36.08,0,no,southeast,11363.2832,Hypertension,I10,Colonoscopy,45378,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+37,male,29.8,0,no,southwest,20420.60465,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Specialty Clinic,Endocrinology,1,3.0
+54,female,31.24,0,no,southeast,10338.9316,Hyperlipidemia,E78.5,Physical Therapy,97110,Fibrates,Academic Medical Center,Cardiology,2,1.0
+49,female,29.925,0,no,northwest,8988.15875,Healthy,Z00.00,Office Visit,99213,,Community Hospital,Primary Care,1,1.0
+50,female,26.22,2,no,northwest,10493.9458,Asthma,J45.909,Colonoscopy,45378,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+26,male,30.0,1,no,southwest,2904.088,Depression,F32.9,Flu Shot,90686,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+45,male,20.35,3,no,southeast,8605.3615,Asthma,J45.909,Office Visit,99213,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+54,female,32.3,1,no,northeast,11512.405,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Academic Medical Center,Primary Care,2,2.0
+38,male,38.39,3,yes,southeast,41949.2441,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Community Hospital,Oncology,3,3.0
+48,female,25.85,3,yes,southeast,24180.9335,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,3,3.0
+28,female,26.315,3,no,northwest,5312.16985,Depression,F32.9,Flu Shot,90686,SSRIs,Urgent Care,Psychiatry,0,1.0
+23,male,24.51,0,no,northeast,2396.0959,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+55,male,32.67,1,no,southeast,10807.4863,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Community Hospital,Orthopedics,2,2.0
+41,male,29.64,5,no,northeast,9222.4026,Depression,F32.9,Flu Shot,90686,SNRIs,Urgent Care,Psychiatry,1,1.0
+25,male,33.33,2,yes,southeast,36124.5737,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Specialty Clinic,Oncology,3,4.0
+33,male,35.75,1,yes,southeast,38282.7495,Cancer (Prostate),C61,Physical Therapy,97110,Hormone Therapy,Community Hospital,Oncology,3,3.0
+30,female,19.95,3,no,northwest,5693.4305,Depression,F32.9,EKG,93000,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+23,female,31.4,0,yes,southwest,34166.273,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Urgent Care,Oncology,3,4.0
+46,male,38.17,2,no,southeast,8347.1643,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+53,female,36.86,3,yes,northwest,46661.4424,Cancer (Breast),C50.919,Knee Replacement,27447,Hormone Therapy,Academic Medical Center,Oncology,4,5.0
+27,female,32.395,1,no,northeast,18903.49141,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+23,female,42.75,1,yes,northeast,40904.1995,Cancer (Prostate),C61,Appendectomy,44950,Hormone Therapy,Community Hospital,Oncology,3,4.0
+63,female,25.08,0,no,northwest,14254.6082,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Community Hospital,Cardiology,1,1.0
+55,male,29.9,0,no,southwest,10214.636,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,1,2.0
+35,female,35.86,2,no,southeast,5836.5204,Hypertension,I10,EKG,93000,Beta-blockers,Community Hospital,Primary Care,1,1.0
+34,male,32.8,1,no,southwest,14358.36437,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Urgent Care,Orthopedics,1,1.0
+19,female,18.6,0,no,southwest,1728.897,Depression,F32.9,Flu Shot,90686,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+39,female,23.87,5,no,southeast,8582.3023,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+27,male,45.9,2,no,southwest,3693.428,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+57,male,40.28,0,no,northeast,20709.02034,Depression,F32.9,Colonoscopy,45378,SNRIs,Community Hospital,Psychiatry,3,2.0
+52,female,18.335,0,no,northwest,9991.03765,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+28,male,33.82,0,no,northwest,19673.33573,Depression,F32.9,Chest X-Ray,71045,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+50,female,28.12,3,no,northwest,11085.5868,Asthma,J45.909,Chest X-Ray,71045,Inhaled Steroids,Community Hospital,Pulmonology,1,1.0
+44,female,25.0,1,no,southwest,7623.518,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Academic Medical Center,Pulmonology,1,1.0
+26,female,22.23,0,no,northwest,3176.2877,Asthma,J45.909,EKG,93000,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+33,male,30.25,0,no,southeast,3704.3545,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Specialty Clinic,Cardiology,1,1.0
+19,female,32.49,0,yes,northwest,36898.73308,Cancer (Breast),C50.919,Chest X-Ray,71045,Hormone Therapy,Community Hospital,Oncology,3,4.0
+50,male,37.07,1,no,southeast,9048.0273,Osteoarthritis,M19.90,Blood Test (CBC),85025,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+41,female,32.6,3,no,southwest,7954.517,Hyperlipidemia,E78.5,EKG,93000,Statins,Academic Medical Center,Cardiology,2,1.0
+52,female,24.86,0,no,southeast,27117.99378,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Urgent Care,Pulmonology,2,1.0
+39,male,32.34,2,no,southeast,6338.0756,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,1,1.0
+50,male,32.3,2,no,southwest,9630.397,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,2,1.0
+52,male,32.775,3,no,northwest,11289.10925,Hypertension,I10,Colonoscopy,45378,Diuretics,Urgent Care,Primary Care,2,1.0
+60,male,32.8,0,yes,southwest,52590.82939,Heart Failure,I50.9,Knee Replacement,27447,Beta-blockers,Academic Medical Center,Cardiology,4,4.0
+20,female,31.92,0,no,northwest,2261.5688,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+55,male,21.5,1,no,southwest,10791.96,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+42,male,34.1,0,no,southwest,5979.731,Hypertension,I10,EKG,93000,ACE Inhibitors,Community Hospital,Primary Care,2,1.0
+18,female,30.305,0,no,northeast,2203.73595,Osteoarthritis,M19.90,EKG,93000,Analgesics,Community Hospital,Orthopedics,1,1.0
+58,female,36.48,0,no,northwest,12235.8392,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,2.0
+43,female,32.56,3,yes,southeast,40941.2854,Heart Failure,I50.9,MRI Brain,70551,Beta-blockers,Urgent Care,Cardiology,4,3.0
+35,female,35.815,1,no,northwest,5630.45785,Hypertension,I10,EKG,93000,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+48,female,27.93,4,no,northwest,11015.1747,Asthma,J45.909,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+36,female,22.135,3,no,northeast,7228.21565,Depression,F32.9,EKG,93000,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+19,male,44.88,0,yes,southeast,39722.7462,Cancer (Prostate),C61,Physical Therapy,97110,Radiation,Community Hospital,Oncology,3,3.0
+23,female,23.18,2,no,northwest,14426.07385,Depression,F32.9,Physical Therapy,97110,SSRIs,Urgent Care,Psychiatry,0,1.0
+20,female,30.59,0,no,northeast,2459.7201,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Community Hospital,Orthopedics,1,1.0
+32,female,41.1,0,no,southwest,3989.841,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Community Hospital,Cardiology,1,1.0
+43,female,34.58,1,no,northwest,7727.2532,Hyperlipidemia,E78.5,EKG,93000,Fibrates,Specialty Clinic,Cardiology,2,1.0
+34,male,42.13,2,no,southeast,5124.1887,Hypertension,I10,Office Visit,99213,Beta-blockers,Urgent Care,Primary Care,1,1.0
+30,male,38.83,1,no,southeast,18963.17192,Depression,F32.9,Chest X-Ray,71045,SSRIs,Urgent Care,Psychiatry,1,1.0
+18,female,28.215,0,no,northeast,2200.83085,Depression,F32.9,EKG,93000,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+41,female,28.31,1,no,northwest,7153.5539,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Urgent Care,Pulmonology,1,1.0
+35,female,26.125,0,no,northeast,5227.98875,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Specialty Clinic,Psychiatry,0,1.0
+57,male,40.37,0,no,southeast,10982.5013,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+29,female,24.6,2,no,southwest,4529.477,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Urgent Care,Psychiatry,0,1.0
+32,male,35.2,2,no,southwest,4670.64,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,1,1.0
+37,female,34.105,1,no,northwest,6112.35295,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+18,male,27.36,1,yes,northeast,17178.6824,Depression,F32.9,Physical Therapy,97110,SSRIs,Specialty Clinic,Psychiatry,1,1.0
+43,female,26.7,2,yes,southwest,22478.6,Depression,F32.9,Physical Therapy,97110,SSRIs,Urgent Care,Psychiatry,3,1.0
+56,female,41.91,0,no,southeast,11093.6229,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Community Hospital,Orthopedics,2,1.0
+38,male,29.26,2,no,northwest,6457.8434,Healthy,Z00.00,Office Visit,99213,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+29,male,32.11,2,no,northwest,4433.9159,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Community Hospital,Cardiology,1,1.0
+22,female,27.1,0,no,southwest,2154.361,Healthy,Z00.00,Blood Test (CBC),85025,,Academic Medical Center,Primary Care,0,1.0
+52,female,24.13,1,yes,northwest,23887.6627,Depression,F32.9,Chest X-Ray,71045,SSRIs,Community Hospital,Psychiatry,3,1.0
+40,female,27.4,1,no,southwest,6496.886,Depression,F32.9,Office Visit,99213,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+23,female,34.865,0,no,northeast,2899.48935,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Urgent Care,Cardiology,1,1.0
+31,male,29.81,0,yes,southeast,19350.3689,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Community Hospital,Pulmonology,1,1.0
+42,female,41.325,1,no,northeast,7650.77375,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+24,female,29.925,0,no,northwest,2850.68375,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+25,female,30.3,0,no,southwest,2632.992,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+48,female,27.36,1,no,northeast,9447.3824,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+23,female,28.49,1,yes,southeast,18328.2381,Diabetes,E11.9,Physical Therapy,97110,Sulfonylureas,Specialty Clinic,Endocrinology,1,2.0
+45,male,23.56,2,no,northeast,8603.8234,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Academic Medical Center,Pulmonology,1,1.0
+20,male,35.625,3,yes,northwest,37465.34375,Cancer (Prostate),C61,Colonoscopy,45378,Hormone Therapy,Specialty Clinic,Oncology,3,4.0
+62,female,32.68,0,no,northwest,13844.7972,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Academic Medical Center,Primary Care,2,1.0
+43,female,25.27,1,yes,northeast,21771.3423,COPD,J44.9,Chest X-Ray,71045,Oxygen Therapy,Urgent Care,Pulmonology,3,2.0
+23,female,28.0,0,no,southwest,13126.67745,Asthma,J45.909,Colonoscopy,45378,Inhaled Steroids,Urgent Care,Pulmonology,0,2.0
+31,female,32.775,2,no,northwest,5327.40025,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Specialty Clinic,Primary Care,1,1.0
+41,female,21.755,1,no,northeast,13725.47184,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,1,2.0
+58,female,32.395,1,no,northeast,13019.16105,Osteoarthritis,M19.90,Physical Therapy,97110,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+48,female,36.575,0,no,northwest,8671.19125,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Community Hospital,Cardiology,2,1.0
+31,female,21.755,0,no,northwest,4134.08245,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+19,female,27.93,3,no,northwest,18838.70366,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+19,female,30.02,0,yes,northwest,33307.5508,Cancer (Breast),C50.919,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,2.0
+41,male,33.55,0,no,southeast,5699.8375,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+40,male,29.355,1,no,northwest,6393.60345,Asthma,J45.909,Office Visit,99213,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+31,female,25.8,2,no,southwest,4934.705,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Community Hospital,Psychiatry,0,1.0
+37,male,24.32,2,no,northwest,6198.7518,Depression,F32.9,Office Visit,99213,SNRIs,Urgent Care,Psychiatry,0,1.0
+46,male,40.375,2,no,northwest,8733.22925,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Community Hospital,Orthopedics,2,1.0
+22,male,32.11,0,no,northwest,2055.3249,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+51,male,32.3,1,no,northeast,9964.06,Hyperlipidemia,E78.5,Flu Shot,90686,Fibrates,Academic Medical Center,Cardiology,2,1.0
+18,female,27.28,3,yes,southeast,18223.4512,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+35,male,17.86,1,no,northwest,5116.5004,Asthma,J45.909,Flu Shot,90686,Bronchodilators,Academic Medical Center,Pulmonology,0,1.0
+59,female,34.8,2,no,southwest,36910.60803,Heart Failure,I50.9,Chest X-Ray,71045,Digoxin,Community Hospital,Cardiology,3,2.0
+36,male,33.4,2,yes,southwest,38415.474,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Urgent Care,Oncology,3,2.0
+37,female,25.555,1,yes,northeast,20296.86345,Diabetes,E11.9,Colonoscopy,45378,Sulfonylureas,Urgent Care,Endocrinology,2,2.0
+59,male,37.1,1,no,southwest,12347.172,Hypertension,I10,Colonoscopy,45378,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+36,male,30.875,1,no,northwest,5373.36425,Hypertension,I10,EKG,93000,Diuretics,Community Hospital,Primary Care,1,1.0
+39,male,34.1,2,no,southeast,23563.01618,Depression,F32.9,Physical Therapy,97110,SNRIs,Academic Medical Center,Psychiatry,2,1.0
+18,male,21.47,0,no,northeast,1702.4553,Asthma,J45.909,EKG,93000,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+52,female,33.3,2,no,southwest,10806.839,Hyperlipidemia,E78.5,Physical Therapy,97110,Statins,Urgent Care,Cardiology,2,1.0
+27,female,31.255,1,no,northwest,3956.07145,Hypertension,I10,Office Visit,99213,Diuretics,Urgent Care,Primary Care,1,1.0
+18,male,39.14,0,no,northeast,12890.05765,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Community Hospital,Orthopedics,1,2.0
+40,male,25.08,0,no,southeast,5415.6612,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+29,male,37.29,2,no,southeast,4058.1161,Osteoarthritis,M19.90,EKG,93000,Analgesics,Urgent Care,Orthopedics,1,1.0
+46,female,34.6,1,yes,southwest,41661.602,Heart Failure,I50.9,MRI Brain,70551,Digoxin,Urgent Care,Cardiology,4,3.0
+38,female,30.21,3,no,northwest,7537.1639,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+30,female,21.945,1,no,northeast,4718.20355,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Community Hospital,Psychiatry,0,1.0
+40,male,24.97,2,no,southeast,6593.5083,Healthy,Z00.00,Office Visit,99213,Multivitamins,Academic Medical Center,Primary Care,0,1.0
+50,male,25.3,0,no,southeast,8442.667,Healthy,Z00.00,Flu Shot,90686,Multivitamins,Academic Medical Center,Primary Care,1,1.0
+20,female,24.42,0,yes,southeast,26125.67477,COPD,J44.9,Physical Therapy,97110,Bronchodilators,Academic Medical Center,Pulmonology,2,3.0
+41,male,23.94,1,no,northeast,6858.4796,Healthy,Z00.00,EKG,93000,Multivitamins,Academic Medical Center,Primary Care,1,1.0
+33,female,39.82,1,no,southeast,4795.6568,Hyperlipidemia,E78.5,EKG,93000,Statins,Academic Medical Center,Cardiology,1,1.0
+38,male,16.815,2,no,northeast,6640.54485,Asthma,J45.909,EKG,93000,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+42,male,37.18,2,no,southeast,7162.0122,Hypertension,I10,EKG,93000,Beta-blockers,Specialty Clinic,Primary Care,2,1.0
+56,male,34.43,0,no,southeast,10594.2257,Hypertension,I10,Physical Therapy,97110,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+58,male,30.305,0,no,northeast,11938.25595,Osteoarthritis,M19.90,Chest X-Ray,71045,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+52,male,34.485,3,yes,northwest,60021.39897,Heart Failure,I50.9,Knee Replacement,27447,Digoxin,Urgent Care,Cardiology,4,5.0
+20,female,21.8,0,yes,southwest,20167.33603,Depression,F32.9,Physical Therapy,97110,SNRIs,Academic Medical Center,Psychiatry,2,1.0
+54,female,24.605,3,no,northwest,12479.70895,Osteoarthritis,M19.90,Physical Therapy,97110,Analgesics,Urgent Care,Orthopedics,1,1.0
+58,male,23.3,0,no,southwest,11345.519,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Urgent Care,Primary Care,1,1.0
+45,female,27.83,2,no,southeast,8515.7587,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Community Hospital,Psychiatry,1,1.0
+26,male,31.065,0,no,northwest,2699.56835,Hypertension,I10,EKG,93000,Diuretics,Urgent Care,Primary Care,1,1.0
+63,female,21.66,0,no,northeast,14449.8544,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+58,female,28.215,0,no,northwest,12224.35085,Hypertension,I10,Chest X-Ray,71045,Beta-blockers,Urgent Care,Primary Care,1,1.0
+37,male,22.705,3,no,northeast,6985.50695,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+25,female,42.13,1,no,southeast,3238.4357,Hypertension,I10,Blood Test (CBC),85025,ACE Inhibitors,Specialty Clinic,Primary Care,1,1.0
+52,male,41.8,2,yes,southeast,47269.854,Cancer (Breast),C50.919,Appendectomy,44950,Chemotherapy,Community Hospital,Oncology,4,4.0
+64,male,36.96,2,yes,southeast,49577.6624,Cancer (Prostate),C61,MRI Brain,70551,Radiation,Urgent Care,Oncology,4,3.0
+22,female,21.28,3,no,northwest,4296.2712,Healthy,Z00.00,Blood Test (CBC),85025,,Academic Medical Center,Primary Care,0,1.0
+28,female,33.11,0,no,southeast,3171.6149,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Urgent Care,Cardiology,1,1.0
+18,male,33.33,0,no,southeast,1135.9407,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Specialty Clinic,Orthopedics,1,1.0
+28,male,24.3,5,no,southwest,5615.369,Healthy,Z00.00,EKG,93000,,Urgent Care,Primary Care,0,1.0
+45,female,25.7,3,no,southwest,9101.798,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,1,1.0
+33,male,29.4,4,no,southwest,6059.173,Asthma,J45.909,EKG,93000,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+18,female,39.82,0,no,southeast,1633.9618,Hypertension,I10,Blood Test (CBC),85025,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+32,male,33.63,1,yes,northeast,37607.5277,Heart Failure,I50.9,Physical Therapy,97110,Digoxin,Academic Medical Center,Cardiology,3,2.0
+24,male,29.83,0,yes,northeast,18648.4217,Depression,F32.9,Chest X-Ray,71045,SNRIs,Urgent Care,Psychiatry,1,1.0
+19,male,19.8,0,no,southwest,1241.565,Depression,F32.9,EKG,93000,SSRIs,Community Hospital,Psychiatry,0,1.0
+20,male,27.3,0,yes,southwest,16232.847,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Specialty Clinic,Pulmonology,1,1.0
+40,female,29.3,4,no,southwest,15828.82173,Diabetes,E11.9,Colonoscopy,45378,Metformin,Academic Medical Center,Endocrinology,0,1.0
+34,female,27.72,0,no,southeast,4415.1588,Asthma,J45.909,Office Visit,99213,Bronchodilators,Specialty Clinic,Pulmonology,0,1.0
+42,female,37.9,0,no,southwest,6474.013,Hypertension,I10,Flu Shot,90686,Diuretics,Urgent Care,Primary Care,2,1.0
+51,female,36.385,3,no,northwest,11436.73815,Hyperlipidemia,E78.5,Colonoscopy,45378,Statins,Specialty Clinic,Cardiology,2,2.0
+54,female,27.645,1,no,northwest,11305.93455,Hypertension,I10,Colonoscopy,45378,Diuretics,Specialty Clinic,Primary Care,1,1.0
+55,male,37.715,3,no,northwest,30063.58055,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Specialty Clinic,Oncology,3,2.0
+52,female,23.18,0,no,northeast,10197.7722,Hypertension,I10,Colonoscopy,45378,Diuretics,Urgent Care,Primary Care,1,1.0
+32,female,20.52,0,no,northeast,4544.2348,Asthma,J45.909,Blood Test (CBC),85025,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+28,male,37.1,1,no,southwest,3277.161,Hyperlipidemia,E78.5,Office Visit,99213,Statins,Specialty Clinic,Cardiology,1,1.0
+41,female,28.05,1,no,southeast,6770.1925,Asthma,J45.909,Flu Shot,90686,Inhaled Steroids,Community Hospital,Pulmonology,1,1.0
+43,female,29.9,1,no,southwest,7337.748,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+49,female,33.345,2,no,northeast,10370.91255,Hypertension,I10,Chest X-Ray,71045,Diuretics,Academic Medical Center,Primary Care,2,1.0
+64,male,23.76,0,yes,southeast,26926.5144,Depression,F32.9,Chest X-Ray,71045,SNRIs,Specialty Clinic,Psychiatry,3,1.0
+55,female,30.5,0,no,southwest,10704.47,Osteoarthritis,M19.90,Colonoscopy,45378,NSAIDs,Specialty Clinic,Orthopedics,2,1.0
+24,male,31.065,0,yes,northeast,34254.05335,Cancer (Breast),C50.919,Chest X-Ray,71045,Chemotherapy,Specialty Clinic,Oncology,3,3.0
+20,female,33.3,0,no,southwest,1880.487,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Community Hospital,Orthopedics,1,1.0
+45,male,27.5,3,no,southwest,8615.3,Depression,F32.9,Office Visit,99213,SNRIs,Academic Medical Center,Psychiatry,1,1.0
+26,male,33.915,1,no,northwest,3292.52985,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Academic Medical Center,Orthopedics,1,1.0
+25,female,34.485,0,no,northwest,3021.80915,Hypertension,I10,EKG,93000,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+43,male,25.52,5,no,southeast,14478.33015,Healthy,Z00.00,Physical Therapy,97110,Multivitamins,Urgent Care,Primary Care,1,1.0
+35,male,27.61,1,no,southeast,4747.0529,Depression,F32.9,Office Visit,99213,SSRIs,Community Hospital,Psychiatry,0,1.0
+26,male,27.06,0,yes,southeast,17043.3414,Depression,F32.9,Physical Therapy,97110,SSRIs,Community Hospital,Psychiatry,1,2.0
+57,male,23.7,0,no,southwest,10959.33,Hypertension,I10,Chest X-Ray,71045,Diuretics,Urgent Care,Primary Care,1,1.0
+22,female,30.4,0,no,northeast,2741.948,Osteoarthritis,M19.90,Flu Shot,90686,NSAIDs,Community Hospital,Orthopedics,1,1.0
+32,female,29.735,0,no,northwest,4357.04365,Asthma,J45.909,EKG,93000,Inhaled Steroids,Specialty Clinic,Pulmonology,0,1.0
+39,male,29.925,1,yes,northeast,22462.04375,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,2,1.0
+25,female,26.79,2,no,northwest,4189.1131,Asthma,J45.909,Office Visit,99213,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+48,female,33.33,0,no,southeast,8283.6807,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Urgent Care,Orthopedics,2,1.0
+47,female,27.645,2,yes,northwest,24535.69855,Diabetes,E11.9,Chest X-Ray,71045,Sulfonylureas,Specialty Clinic,Endocrinology,3,3.0
+18,female,21.66,0,yes,northeast,14283.4594,COPD,J44.9,Physical Therapy,97110,Oxygen Therapy,Specialty Clinic,Pulmonology,1,1.0
+18,male,30.03,1,no,southeast,1720.3537,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Statins,Specialty Clinic,Cardiology,1,1.0
+61,male,36.3,1,yes,southwest,47403.88,Cancer (Breast),C50.919,MRI Brain,70551,Hormone Therapy,Urgent Care,Oncology,4,4.0
+47,female,24.32,0,no,northeast,8534.6718,Healthy,Z00.00,EKG,93000,,Community Hospital,Primary Care,1,1.0
+28,female,17.29,0,no,northeast,3732.6251,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+36,female,25.9,1,no,southwest,5472.449,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Community Hospital,Pulmonology,0,1.0
+20,male,39.4,2,yes,southwest,38344.566,Cancer (Prostate),C61,Chest X-Ray,71045,Radiation,Community Hospital,Oncology,3,3.0
+44,male,34.32,1,no,southeast,7147.4728,Osteoarthritis,M19.90,Flu Shot,90686,Analgesics,Specialty Clinic,Orthopedics,2,1.0
+38,female,19.95,2,no,northeast,7133.9025,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Academic Medical Center,Primary Care,0,1.0
+19,male,34.9,0,yes,southwest,34828.654,Cancer (Prostate),C61,Physical Therapy,97110,Hormone Therapy,Urgent Care,Oncology,3,3.0
+21,male,23.21,0,no,southeast,1515.3449,Depression,F32.9,EKG,93000,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+46,male,25.745,3,no,northwest,9301.89355,Asthma,J45.909,EKG,93000,Bronchodilators,Specialty Clinic,Pulmonology,1,1.0
+58,male,25.175,0,no,northeast,11931.12525,Hypertension,I10,Colonoscopy,45378,Diuretics,Urgent Care,Primary Care,1,1.0
+20,male,22.0,1,no,southwest,1964.78,Depression,F32.9,Office Visit,99213,SSRIs,Community Hospital,Psychiatry,0,1.0
+18,male,26.125,0,no,northeast,1708.92575,Depression,F32.9,Office Visit,99213,SNRIs,Academic Medical Center,Psychiatry,0,1.0
+28,female,26.51,2,no,southeast,4340.4409,Depression,F32.9,Office Visit,99213,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+33,male,27.455,2,no,northwest,5261.46945,Asthma,J45.909,EKG,93000,Inhaled Steroids,Urgent Care,Pulmonology,0,1.0
+19,female,25.745,1,no,northwest,2710.82855,Asthma,J45.909,Blood Test (CBC),85025,Bronchodilators,Urgent Care,Pulmonology,0,1.0
+45,male,30.36,0,yes,southeast,62592.87309,Heart Failure,I50.9,Appendectomy,44950,Beta-blockers,Specialty Clinic,Cardiology,4,5.0
+62,male,30.875,3,yes,northwest,46718.16325,Cancer (Breast),C50.919,MRI Brain,70551,Chemotherapy,Urgent Care,Oncology,4,5.0
+25,female,20.8,1,no,southwest,3208.787,Depression,F32.9,Office Visit,99213,SNRIs,Specialty Clinic,Psychiatry,0,1.0
+43,male,27.8,0,yes,southwest,37829.7242,Cancer (Breast),C50.919,Physical Therapy,97110,Chemotherapy,Urgent Care,Oncology,3,3.0
+42,male,24.605,2,yes,northeast,21259.37795,Diabetes,E11.9,Physical Therapy,97110,Metformin,Urgent Care,Endocrinology,3,2.0
+24,female,27.72,0,no,southeast,2464.6188,Healthy,Z00.00,Office Visit,99213,,Community Hospital,Primary Care,0,1.0
+29,female,21.85,0,yes,northeast,16115.3045,COPD,J44.9,Chest X-Ray,71045,Bronchodilators,Urgent Care,Pulmonology,1,2.0
+32,male,28.12,4,yes,northwest,21472.4788,Diabetes,E11.9,Chest X-Ray,71045,Insulin,Academic Medical Center,Endocrinology,2,2.0
+25,female,30.2,0,yes,southwest,33900.653,Cancer (Breast),C50.919,Colonoscopy,45378,Chemotherapy,Specialty Clinic,Oncology,3,3.0
+41,male,32.2,2,no,southwest,6875.961,Hyperlipidemia,E78.5,Blood Test (CBC),85025,Fibrates,Community Hospital,Cardiology,2,1.0
+42,male,26.315,1,no,northwest,6940.90985,Depression,F32.9,EKG,93000,SSRIs,Urgent Care,Psychiatry,1,1.0
+33,female,26.695,0,no,northwest,4571.41305,Healthy,Z00.00,Blood Test (CBC),85025,Multivitamins,Specialty Clinic,Primary Care,0,1.0
+34,male,42.9,1,no,southwest,4536.259,Hyperlipidemia,E78.5,Flu Shot,90686,Statins,Specialty Clinic,Cardiology,1,1.0
+19,female,34.7,2,yes,southwest,36397.576,Heart Failure,I50.9,Chest X-Ray,71045,Diuretics,Urgent Care,Cardiology,3,2.0
+30,female,23.655,3,yes,northwest,18765.87545,Depression,F32.9,Chest X-Ray,71045,SSRIs,Urgent Care,Psychiatry,1,1.0
+18,male,28.31,1,no,northeast,11272.33139,Asthma,J45.909,Physical Therapy,97110,Inhaled Steroids,Academic Medical Center,Pulmonology,0,1.0
+19,female,20.6,0,no,southwest,1731.677,Depression,F32.9,EKG,93000,SNRIs,Urgent Care,Psychiatry,0,1.0
+18,male,53.13,0,no,southeast,1163.4627,Hyperlipidemia,E78.5,EKG,93000,Statins,Urgent Care,Cardiology,1,1.0
+35,male,39.71,4,no,northeast,19496.71917,Depression,F32.9,Chest X-Ray,71045,SNRIs,Community Hospital,Psychiatry,1,2.0
+39,female,26.315,2,no,northwest,7201.70085,Depression,F32.9,Blood Test (CBC),85025,SNRIs,Community Hospital,Psychiatry,0,1.0
+31,male,31.065,3,no,northwest,5425.02335,Osteoarthritis,M19.90,Office Visit,99213,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+62,male,26.695,0,yes,northeast,28101.33305,COPD,J44.9,Colonoscopy,45378,Bronchodilators,Specialty Clinic,Pulmonology,3,2.0
+62,male,38.83,0,no,southeast,12981.3457,Hypertension,I10,Physical Therapy,97110,Beta-blockers,Urgent Care,Primary Care,2,1.0
+42,female,40.37,2,yes,southeast,43896.3763,Cancer (Breast),C50.919,Knee Replacement,27447,Chemotherapy,Academic Medical Center,Oncology,4,5.0
+31,male,25.935,1,no,northwest,4239.89265,Depression,F32.9,Blood Test (CBC),85025,SSRIs,Academic Medical Center,Psychiatry,0,1.0
+61,male,33.535,0,no,northeast,13143.33665,Osteoarthritis,M19.90,Colonoscopy,45378,Analgesics,Community Hospital,Orthopedics,2,1.0
+42,female,32.87,0,no,northeast,7050.0213,Osteoarthritis,M19.90,Blood Test (CBC),85025,Analgesics,Urgent Care,Orthopedics,2,1.0
+51,male,30.03,1,no,southeast,9377.9047,Osteoarthritis,M19.90,Office Visit,99213,Analgesics,Urgent Care,Orthopedics,2,1.0
+23,female,24.225,2,no,northeast,22395.74424,Depression,F32.9,Physical Therapy,97110,SNRIs,Urgent Care,Psychiatry,1,1.0
+52,male,38.6,2,no,southwest,10325.206,Hypertension,I10,Chest X-Ray,71045,ACE Inhibitors,Specialty Clinic,Primary Care,2,1.0
+57,female,25.74,2,no,southeast,12629.1656,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Urgent Care,Cardiology,1,1.0
+23,female,33.4,0,no,southwest,10795.93733,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Community Hospital,Cardiology,1,2.0
+52,female,44.7,3,no,southwest,11411.685,Hyperlipidemia,E78.5,Colonoscopy,45378,Fibrates,Academic Medical Center,Cardiology,2,1.0
+50,male,30.97,3,no,northwest,10600.5483,Osteoarthritis,M19.90,Chest X-Ray,71045,NSAIDs,Academic Medical Center,Orthopedics,2,1.0
+18,female,31.92,0,no,northeast,2205.9808,Osteoarthritis,M19.90,EKG,93000,NSAIDs,Academic Medical Center,Orthopedics,1,1.0
+18,female,36.85,0,no,southeast,1629.8335,Hypertension,I10,EKG,93000,Beta-blockers,Academic Medical Center,Primary Care,1,1.0
+21,female,25.8,0,no,southwest,2007.945,Healthy,Z00.00,Office Visit,99213,,Specialty Clinic,Primary Care,0,1.0
+61,female,29.07,0,yes,northwest,29141.3603,Diabetes,E11.9,Physical Therapy,97110,Metformin,Specialty Clinic,Endocrinology,3,3.0
